@@ -1,0 +1,2256 @@
+
+============================================================
+Game 1  [2026-05-31 14:15:21]
+Mode: AI vs AI  |  Depth: 3  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 174  time: 14ms]
+Move  2: Yellow (AI   ) → column 2, row 1  [nodes: 373  time: 40ms]
+Move  3: Red    (AI   ) → column 5, row 1  [nodes: 382  time: 39ms]
+Move  4: Yellow (AI   ) → column 6, row 1  [nodes: 519  time: 50ms]
+Move  5: Red    (AI   ) → column 4, row 2  [nodes: 223  time: 27ms]
+Move  6: Yellow (AI   ) → column 5, row 2  [nodes: 410  time: 37ms]
+Move  7: Red    (AI   ) → column 4, row 3  [nodes: 138  time: 18ms]
+Move  8: Yellow (AI   ) → column 4, row 4  [nodes: 137  time: 22ms]
+Move  9: Red    (AI   ) → column 5, row 3  [nodes: 465  time: 50ms]
+Move 10: Yellow (AI   ) → column 4, row 5  [nodes: 646  time: 61ms]
+Move 11: Red    (AI   ) → column 3, row 1  [nodes: 499  time: 45ms]
+Move 12: Yellow (AI   ) → column 5, row 4  [nodes: 465  time: 46ms]
+Move 13: Red    (AI   ) → column 4, row 6  [nodes: 450  time: 48ms]
+Move 14: Yellow (AI   ) → column 5, row 5  [nodes: 251  time: 28ms]
+Move 15: Red    (AI   ) → column 5, row 6  [nodes: 329  time: 38ms]
+Move 16: Yellow (AI   ) → column 2, row 2  [nodes: 189  time: 21ms]
+Move 17: Red    (AI   ) → column 2, row 3  [nodes: 228  time: 28ms]
+Move 18: Yellow (AI   ) → column 2, row 4  [nodes: 162  time: 18ms]
+Move 19: Red    (AI   ) → column 2, row 5  [nodes: 180  time: 21ms]
+Move 20: Yellow (AI   ) → column 2, row 6  [nodes: 173  time: 20ms]
+Move 21: Red    (AI   ) → column 1, row 1  [nodes: 118  time: 12ms]
+Move 22: Yellow (AI   ) → column 1, row 2  [nodes: 132  time: 16ms]
+Move 23: Red    (AI   ) → column 1, row 3  [nodes: 121  time: 15ms]
+Move 24: Yellow (AI   ) → column 1, row 4  [nodes: 110  time: 13ms]
+Move 25: Red    (AI   ) → column 6, row 2  [nodes: 94  time: 11ms]
+Move 26: Yellow (AI   ) → column 7, row 1  [nodes: 117  time: 14ms]
+Move 27: Red    (AI   ) → column 7, row 2  [nodes: 120  time: 15ms]
+Move 28: Yellow (AI   ) → column 7, row 3  [nodes: 107  time: 11ms]
+Move 29: Red    (AI   ) → column 1, row 5  [nodes: 132  time: 13ms]
+Move 30: Yellow (AI   ) → column 1, row 6  [nodes: 81  time: 8ms]
+Move 31: Red    (AI   ) → column 7, row 4  [nodes: 52  time: 7ms]
+Move 32: Yellow (AI   ) → column 7, row 5  [nodes: 39  time: 5ms]
+Move 33: Red    (AI   ) → column 7, row 6  [nodes: 38  time: 4ms]
+Move 34: Yellow (AI   ) → column 3, row 2  [nodes: 10  time: 1ms]
+Move 35: Red    (AI   ) → column 3, row 3  [nodes: 3  time: 0ms]
+------------------------------------------------------------
+Result: Red wins!  (35 moves, 15.3s)
+AI stats: 7,667 total nodes  |  avg 219 nodes/move  |  avg 23ms/move
+
+============================================================
+Game 2  [2026-05-31 14:17:10]
+Mode: AI vs AI  |  Depth: 7  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 11,077  time: 318ms]
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 29,282  time: 1137ms]
+Move  3: Red    (AI   ) → column 4, row 3  [nodes: 51,508  time: 1767ms]
+Move  4: Yellow (AI   ) → column 4, row 4  [nodes: 41,933  time: 1637ms]
+Move  5: Red    (AI   ) → column 4, row 5  [nodes: 85,708  time: 3219ms]
+Move  6: Yellow (AI   ) → column 3, row 1  [nodes: 77,569  time: 2949ms]
+Move  7: Red    (AI   ) → column 3, row 2  [nodes: 26,781  time: 953ms]
+Move  8: Yellow (AI   ) → column 3, row 3  [nodes: 35,887  time: 1298ms]
+Move  9: Red    (AI   ) → column 3, row 4  [nodes: 48,514  time: 1785ms]
+Move 10: Yellow (AI   ) → column 6, row 1  [nodes: 92,123  time: 3612ms]
+Move 11: Red    (AI   ) → column 6, row 2  [nodes: 67,739  time: 2636ms]
+Move 12: Yellow (AI   ) → column 6, row 3  [nodes: 73,518  time: 2876ms]
+Move 13: Red    (AI   ) → column 6, row 4  [nodes: 58,897  time: 2304ms]
+Move 14: Yellow (AI   ) → column 6, row 5  [nodes: 60,549  time: 2307ms]
+Move 15: Red    (AI   ) → column 6, row 6  [nodes: 26,007  time: 1011ms]
+Move 16: Yellow (AI   ) → column 4, row 6  [nodes: 11,625  time: 446ms]
+Move 17: Red    (AI   ) → column 3, row 5  [nodes: 6,895  time: 283ms]
+Move 18: Yellow (AI   ) → column 1, row 1  [nodes: 13,843  time: 498ms]
+Move 19: Red    (AI   ) → column 5, row 1  [nodes: 5,363  time: 204ms]
+Move 20: Yellow (AI   ) → column 5, row 2  [nodes: 5,519  time: 192ms]
+Move 21: Red    (AI   ) → column 5, row 3  [nodes: 4,260  time: 162ms]
+Move 22: Yellow (AI   ) → column 2, row 1  [nodes: 3,955  time: 130ms]
+Move 23: Red    (AI   ) → column 2, row 2  [nodes: 3,659  time: 152ms]
+Move 24: Yellow (AI   ) → column 2, row 3  [nodes: 6,515  time: 240ms]
+Move 25: Red    (AI   ) → column 3, row 6  [nodes: 3,186  time: 134ms]
+Move 26: Yellow (AI   ) → column 1, row 2  [nodes: 4,032  time: 166ms]
+Move 27: Red    (AI   ) → column 5, row 4  [nodes: 2,998  time: 130ms]
+Move 28: Yellow (AI   ) → column 1, row 3  [nodes: 1,794  time: 87ms]
+Move 29: Red    (AI   ) → column 1, row 4  [nodes: 1,226  time: 64ms]
+Move 30: Yellow (AI   ) → column 2, row 4  [nodes: 746  time: 44ms]
+Move 31: Red    (AI   ) → column 1, row 5  [nodes: 322  time: 8ms]
+Move 32: Yellow (AI   ) → column 2, row 5  [nodes: 184  time: 15ms]
+Move 33: Red    (AI   ) → column 2, row 6  [nodes: 121  time: 12ms]
+Move 34: Yellow (AI   ) → column 5, row 5  [nodes: 55  time: 3ms]
+Move 35: Red    (AI   ) → column 5, row 6  [nodes: 37  time: 2ms]
+Move 36: Yellow (AI   ) → column 1, row 6  [nodes: 14  time: 2ms]
+Move 37: Red    (AI   ) → column 7, row 1  [nodes: 6  time: 0ms]
+Move 38: Yellow (AI   ) → column 7, row 2  [nodes: 5  time: 0ms]
+Move 39: Red    (AI   ) → column 7, row 3  [nodes: 4  time: 0ms]
+Move 40: Yellow (AI   ) → column 7, row 4  [nodes: 3  time: 0ms]
+Move 41: Red    (AI   ) → column 7, row 5  [nodes: 2  time: 0ms]
+Move 42: Yellow (AI   ) → column 7, row 6  [nodes: 1  time: 0ms]
+------------------------------------------------------------
+Result: Draw  (42 moves, 50.3s)
+AI stats: 863,462 total nodes  |  avg 20,558 nodes/move  |  avg 780ms/move
+
+============================================================
+Game 3  [2026-05-31 14:18:05]
+Mode: AI vs AI  |  Depth: 7  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 11,077  time: 329ms]
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 29,282  time: 1141ms]
+Move  3: Red    (AI   ) → column 4, row 3  [nodes: 51,508  time: 1768ms]
+Move  4: Yellow (AI   ) → column 4, row 4  [nodes: 41,933  time: 1634ms]
+Move  5: Red    (AI   ) → column 4, row 5  [nodes: 85,708  time: 3204ms]
+Move  6: Yellow (AI   ) → column 3, row 1  [nodes: 77,569  time: 2940ms]
+Move  7: Red    (AI   ) → column 3, row 2  [nodes: 26,781  time: 942ms]
+Move  8: Yellow (AI   ) → column 3, row 3  [nodes: 35,887  time: 1310ms]
+Move  9: Red    (AI   ) → column 3, row 4  [nodes: 48,514  time: 1771ms]
+Move 10: Yellow (AI   ) → column 6, row 1  [nodes: 92,123  time: 3491ms]
+Move 11: Red    (AI   ) → column 6, row 2  [nodes: 67,739  time: 2629ms]
+Move 12: Yellow (AI   ) → column 6, row 3  [nodes: 73,518  time: 2854ms]
+Move 13: Red    (AI   ) → column 6, row 4  [nodes: 58,897  time: 2333ms]
+Move 14: Yellow (AI   ) → column 6, row 5  [nodes: 60,549  time: 2362ms]
+Move 15: Red    (AI   ) → column 6, row 6  [nodes: 26,007  time: 1024ms]
+Move 16: Yellow (AI   ) → column 4, row 6  [nodes: 11,625  time: 455ms]
+Move 17: Red    (AI   ) → column 3, row 5  [nodes: 6,895  time: 280ms]
+Move 18: Yellow (AI   ) → column 1, row 1  [nodes: 13,843  time: 520ms]
+Move 19: Red    (AI   ) → column 5, row 1  [nodes: 5,363  time: 217ms]
+Move 20: Yellow (AI   ) → column 5, row 2  [nodes: 5,519  time: 204ms]
+Move 21: Red    (AI   ) → column 5, row 3  [nodes: 4,260  time: 170ms]
+Move 22: Yellow (AI   ) → column 2, row 1  [nodes: 3,955  time: 152ms]
+Move 23: Red    (AI   ) → column 2, row 2  [nodes: 3,659  time: 135ms]
+Move 24: Yellow (AI   ) → column 2, row 3  [nodes: 6,515  time: 245ms]
+Move 25: Red    (AI   ) → column 3, row 6  [nodes: 3,186  time: 127ms]
+Move 26: Yellow (AI   ) → column 1, row 2  [nodes: 4,032  time: 164ms]
+Move 27: Red    (AI   ) → column 5, row 4  [nodes: 2,998  time: 130ms]
+Move 28: Yellow (AI   ) → column 1, row 3  [nodes: 1,794  time: 89ms]
+Move 29: Red    (AI   ) → column 1, row 4  [nodes: 1,226  time: 61ms]
+Move 30: Yellow (AI   ) → column 2, row 4  [nodes: 746  time: 44ms]
+Move 31: Red    (AI   ) → column 1, row 5  [nodes: 322  time: 20ms]
+Move 32: Yellow (AI   ) → column 2, row 5  [nodes: 184  time: 13ms]
+Move 33: Red    (AI   ) → column 2, row 6  [nodes: 121  time: 9ms]
+Move 34: Yellow (AI   ) → column 5, row 5  [nodes: 55  time: 3ms]
+Move 35: Red    (AI   ) → column 5, row 6  [nodes: 37  time: 2ms]
+Move 36: Yellow (AI   ) → column 1, row 6  [nodes: 14  time: 1ms]
+Move 37: Red    (AI   ) → column 7, row 1  [nodes: 6  time: 0ms]
+Move 38: Yellow (AI   ) → column 7, row 2  [nodes: 5  time: 0ms]
+Move 39: Red    (AI   ) → column 7, row 3  [nodes: 4  time: 0ms]
+Move 40: Yellow (AI   ) → column 7, row 4  [nodes: 3  time: 0ms]
+Move 41: Red    (AI   ) → column 7, row 5  [nodes: 2  time: 0ms]
+Move 42: Yellow (AI   ) → column 7, row 6  [nodes: 1  time: 0ms]
+------------------------------------------------------------
+Result: Draw  (42 moves, 50.1s)
+AI stats: 863,462 total nodes  |  avg 20,558 nodes/move  |  avg 780ms/move
+
+============================================================
+Game 4  [2026-05-31 14:19:42]
+Mode: AI vs Human  |  Depth: 7  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 11,077  time: 324ms]
+Move  2: Yellow (Human) → column 5, row 1
+Move  3: Red    (AI   ) → column 4, row 2  [nodes: 18,533  time: 593ms]
+Move  4: Yellow (Human) → column 3, row 1
+Move  5: Red    (AI   ) → column 4, row 3  [nodes: 15,844  time: 525ms]
+Move  6: Yellow (Human) → column 4, row 4
+Move  7: Red    (AI   ) → column 4, row 5  [nodes: 33,140  time: 1283ms]
+Move  8: Yellow (Human) → column 5, row 2
+Move  9: Red    (AI   ) → column 5, row 3  [nodes: 17,131  time: 620ms]
+Move 10: Yellow (Human) → column 1, row 1
+Move 11: Red    (AI   ) → column 5, row 4  [nodes: 32,670  time: 1188ms]
+Move 12: Yellow (Human) → column 2, row 1
+Move 13: Red    (AI   ) → column 2, row 2  [nodes: 38,536  time: 1388ms]
+Move 14: Yellow (Human) → column 3, row 2
+Move 15: Red    (AI   ) → column 3, row 3  [nodes: 18,593  time: 698ms]
+Move 16: Yellow (Human) → column 2, row 3
+Move 17: Red    (AI   ) → column 2, row 4  [nodes: 23,030  time: 890ms]
+Move 18: Yellow (Human) → column 3, row 4
+Move 19: Red    (AI   ) → column 5, row 5  [nodes: 11,787  time: 426ms]
+Move 20: Yellow (Human) → column 5, row 6
+Move 21: Red    (AI   ) → column 3, row 5  [nodes: 3,755  time: 138ms]
+Move 22: Yellow (Human) → column 2, row 5
+Move 23: Red    (AI   ) → column 4, row 6  [nodes: 1,876  time: 90ms]
+Move 24: Yellow (Human) → column 3, row 6
+Move 25: Red    (AI   ) → column 2, row 6  [nodes: 1,111  time: 63ms]
+Move 26: Yellow (Human) → column 6, row 1
+Move 27: Red    (AI   ) → column 6, row 2  [nodes: 423  time: 29ms]
+Move 28: Yellow (Human) → column 6, row 3
+Move 29: Red    (AI   ) → column 7, row 1  [nodes: 347  time: 28ms]
+Move 30: Yellow (Human) → column 7, row 2
+Move 31: Red    (AI   ) → column 6, row 4  [nodes: 110  time: 6ms]
+Move 32: Yellow (Human) → column 7, row 3
+Move 33: Red    (AI   ) → column 6, row 5  [nodes: 31  time: 1ms]
+------------------------------------------------------------
+Result: Red wins!  (33 moves, 83.2s)
+AI stats: 227,994 total nodes  |  avg 13,411 nodes/move  |  avg 487ms/move
+
+============================================================
+Game 5  [2026-05-31 14:45:59]
+Mode: AI vs AI  |  Depth: 7  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 11,077  time: 207ms]
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 29,282  time: 854ms]
+Move  3: Red    (AI   ) → column 4, row 3  [nodes: 51,508  time: 1245ms]
+Move  4: Yellow (AI   ) → column 4, row 4  [nodes: 41,933  time: 1226ms]
+Move  5: Red    (AI   ) → column 4, row 5  [nodes: 85,708  time: 2339ms]
+Move  6: Yellow (AI   ) → column 3, row 1  [nodes: 77,569  time: 2140ms]
+Move  7: Red    (AI   ) → column 3, row 2  [nodes: 26,781  time: 669ms]
+Move  8: Yellow (AI   ) → column 3, row 3  [nodes: 35,887  time: 949ms]
+Move  9: Red    (AI   ) → column 3, row 4  [nodes: 48,514  time: 1262ms]
+Move 10: Yellow (AI   ) → column 6, row 1  [nodes: 92,123  time: 2541ms]
+Move 11: Red    (AI   ) → column 6, row 2  [nodes: 67,739  time: 1933ms]
+Move 12: Yellow (AI   ) → column 6, row 3  [nodes: 73,518  time: 2133ms]
+Move 13: Red    (AI   ) → column 6, row 4  [nodes: 58,897  time: 1679ms]
+Move 14: Yellow (AI   ) → column 6, row 5  [nodes: 60,549  time: 1684ms]
+Move 15: Red    (AI   ) → column 6, row 6  [nodes: 26,007  time: 737ms]
+Move 16: Yellow (AI   ) → column 4, row 6  [nodes: 11,625  time: 325ms]
+Move 17: Red    (AI   ) → column 3, row 5  [nodes: 6,895  time: 202ms]
+Move 18: Yellow (AI   ) → column 1, row 1  [nodes: 13,843  time: 356ms]
+Move 19: Red    (AI   ) → column 5, row 1  [nodes: 5,363  time: 144ms]
+Move 20: Yellow (AI   ) → column 5, row 2  [nodes: 5,519  time: 131ms]
+Move 21: Red    (AI   ) → column 5, row 3  [nodes: 4,260  time: 117ms]
+Move 22: Yellow (AI   ) → column 2, row 1  [nodes: 3,955  time: 96ms]
+Move 23: Red    (AI   ) → column 2, row 2  [nodes: 3,659  time: 114ms]
+Move 24: Yellow (AI   ) → column 2, row 3  [nodes: 6,515  time: 160ms]
+Move 25: Red    (AI   ) → column 3, row 6  [nodes: 3,186  time: 83ms]
+Move 26: Yellow (AI   ) → column 1, row 2  [nodes: 4,032  time: 101ms]
+Move 27: Red    (AI   ) → column 5, row 4  [nodes: 2,998  time: 93ms]
+Move 28: Yellow (AI   ) → column 1, row 3  [nodes: 1,794  time: 57ms]
+Move 29: Red    (AI   ) → column 1, row 4  [nodes: 1,226  time: 46ms]
+Move 30: Yellow (AI   ) → column 2, row 4  [nodes: 746  time: 25ms]
+Move 31: Red    (AI   ) → column 1, row 5  [nodes: 322  time: 9ms]
+Move 32: Yellow (AI   ) → column 2, row 5  [nodes: 184  time: 7ms]
+Move 33: Red    (AI   ) → column 2, row 6  [nodes: 121  time: 4ms]
+Move 34: Yellow (AI   ) → column 5, row 5  [nodes: 55  time: 3ms]
+Move 35: Red    (AI   ) → column 5, row 6  [nodes: 37  time: 0ms]
+Move 36: Yellow (AI   ) → column 1, row 6  [nodes: 14  time: 0ms]
+Move 37: Red    (AI   ) → column 7, row 1  [nodes: 6  time: 0ms]
+Move 38: Yellow (AI   ) → column 7, row 2  [nodes: 5  time: 0ms]
+Move 39: Red    (AI   ) → column 7, row 3  [nodes: 4  time: 0ms]
+Move 40: Yellow (AI   ) → column 7, row 4  [nodes: 3  time: 0ms]
+Move 41: Red    (AI   ) → column 7, row 5  [nodes: 2  time: 0ms]
+Move 42: Yellow (AI   ) → column 7, row 6  [nodes: 1  time: 0ms]
+------------------------------------------------------------
+Result: Draw  (42 moves, 40.9s)
+AI stats: 863,462 total nodes  |  avg 20,558 nodes/move  |  avg 563ms/move
+
+============================================================
+Game 6  [2026-05-31 14:46:47]
+Mode: AI vs AI  |  Depth: 0  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 7  time: 0ms]
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 7  time: 1ms]
+Move  3: Red    (AI   ) → column 3, row 1  [nodes: 7  time: 0ms]
+Move  4: Yellow (AI   ) → column 3, row 2  [nodes: 7  time: 2ms]
+Move  5: Red    (AI   ) → column 5, row 1  [nodes: 7  time: 2ms]
+Move  6: Yellow (AI   ) → column 5, row 2  [nodes: 7  time: 2ms]
+Move  7: Red    (AI   ) → column 2, row 1  [nodes: 7  time: 1ms]
+------------------------------------------------------------
+Result: Red wins!  (7 moves, 2.5s)
+AI stats: 49 total nodes  |  avg 7 nodes/move  |  avg 1ms/move
+
+============================================================
+Game 7  [2026-05-31 14:47:09]
+Mode: AI vs AI  |  Depth: 1  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 20  time: 1ms]
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 20  time: 4ms]
+Move  3: Red    (AI   ) → column 4, row 3  [nodes: 22  time: 1ms]
+Move  4: Yellow (AI   ) → column 4, row 4  [nodes: 20  time: 3ms]
+Move  5: Red    (AI   ) → column 4, row 5  [nodes: 25  time: 4ms]
+Move  6: Yellow (AI   ) → column 4, row 6  [nodes: 25  time: 1ms]
+Move  7: Red    (AI   ) → column 3, row 1  [nodes: 18  time: 3ms]
+Move  8: Yellow (AI   ) → column 5, row 1  [nodes: 26  time: 5ms]
+Move  9: Red    (AI   ) → column 5, row 2  [nodes: 28  time: 5ms]
+Move 10: Yellow (AI   ) → column 5, row 3  [nodes: 26  time: 4ms]
+Move 11: Red    (AI   ) → column 5, row 4  [nodes: 32  time: 5ms]
+Move 12: Yellow (AI   ) → column 3, row 2  [nodes: 17  time: 1ms]
+Move 13: Red    (AI   ) → column 3, row 3  [nodes: 17  time: 1ms]
+Move 14: Yellow (AI   ) → column 3, row 4  [nodes: 17  time: 1ms]
+Move 15: Red    (AI   ) → column 3, row 5  [nodes: 17  time: 1ms]
+Move 16: Yellow (AI   ) → column 5, row 5  [nodes: 22  time: 3ms]
+Move 17: Red    (AI   ) → column 3, row 6  [nodes: 20  time: 3ms]
+Move 18: Yellow (AI   ) → column 2, row 1  [nodes: 21  time: 3ms]
+Move 19: Red    (AI   ) → column 2, row 2  [nodes: 20  time: 3ms]
+Move 20: Yellow (AI   ) → column 2, row 3  [nodes: 18  time: 1ms]
+Move 21: Red    (AI   ) → column 2, row 4  [nodes: 20  time: 2ms]
+Move 22: Yellow (AI   ) → column 2, row 5  [nodes: 18  time: 2ms]
+Move 23: Red    (AI   ) → column 7, row 1  [nodes: 26  time: 4ms]
+Move 24: Yellow (AI   ) → column 7, row 2  [nodes: 28  time: 4ms]
+Move 25: Red    (AI   ) → column 7, row 3  [nodes: 28  time: 4ms]
+Move 26: Yellow (AI   ) → column 7, row 4  [nodes: 28  time: 6ms]
+Move 27: Red    (AI   ) → column 7, row 5  [nodes: 28  time: 3ms]
+Move 28: Yellow (AI   ) → column 7, row 6  [nodes: 27  time: 2ms]
+Move 29: Red    (AI   ) → column 5, row 6  [nodes: 10  time: 2ms]
+Move 30: Yellow (AI   ) → column 2, row 6  [nodes: 7  time: 1ms]
+Move 31: Red    (AI   ) → column 6, row 1  [nodes: 5  time: 0ms]
+Move 32: Yellow (AI   ) → column 1, row 1  [nodes: 6  time: 1ms]
+Move 33: Red    (AI   ) → column 1, row 2  [nodes: 6  time: 0ms]
+Move 34: Yellow (AI   ) → column 1, row 3  [nodes: 6  time: 1ms]
+Move 35: Red    (AI   ) → column 1, row 4  [nodes: 6  time: 1ms]
+Move 36: Yellow (AI   ) → column 1, row 5  [nodes: 6  time: 1ms]
+Move 37: Red    (AI   ) → column 1, row 6  [nodes: 5  time: 1ms]
+Move 38: Yellow (AI   ) → column 6, row 2  [nodes: 2  time: 0ms]
+Move 39: Red    (AI   ) → column 6, row 3  [nodes: 1  time: 0ms]
+------------------------------------------------------------
+Result: Red wins!  (39 moves, 15.6s)
+AI stats: 694 total nodes  |  avg 17 nodes/move  |  avg 2ms/move
+
+============================================================
+Game 8  [2026-05-31 14:59:53]
+Mode: AI vs AI  |  Depth: 7  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 11,077  time: 69ms]
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 29,282  time: 253ms]
+Move  3: Red    (AI   ) → column 4, row 3  [nodes: 51,508  time: 360ms]
+Move  4: Yellow (AI   ) → column 4, row 4  [nodes: 41,933  time: 344ms]
+Move  5: Red    (AI   ) → column 4, row 5  [nodes: 85,708  time: 655ms]
+Move  6: Yellow (AI   ) → column 3, row 1  [nodes: 77,569  time: 606ms]
+Move  7: Red    (AI   ) → column 3, row 2  [nodes: 26,781  time: 201ms]
+Move  8: Yellow (AI   ) → column 3, row 3  [nodes: 35,887  time: 284ms]
+Move  9: Red    (AI   ) → column 3, row 4  [nodes: 48,514  time: 366ms]
+Move 10: Yellow (AI   ) → column 6, row 1  [nodes: 92,123  time: 729ms]
+Move 11: Red    (AI   ) → column 6, row 2  [nodes: 67,739  time: 551ms]
+Move 12: Yellow (AI   ) → column 6, row 3  [nodes: 73,518  time: 600ms]
+Move 13: Red    (AI   ) → column 6, row 4  [nodes: 58,897  time: 481ms]
+Move 14: Yellow (AI   ) → column 6, row 5  [nodes: 60,549  time: 488ms]
+Move 15: Red    (AI   ) → column 6, row 6  [nodes: 26,007  time: 230ms]
+Move 16: Yellow (AI   ) → column 4, row 6  [nodes: 11,625  time: 120ms]
+Move 17: Red    (AI   ) → column 3, row 5  [nodes: 6,895  time: 84ms]
+Move 18: Yellow (AI   ) → column 1, row 1  [nodes: 13,843  time: 130ms]
+Move 19: Red    (AI   ) → column 5, row 1  [nodes: 5,363  time: 66ms]
+Move 20: Yellow (AI   ) → column 5, row 2  [nodes: 5,519  time: 63ms]
+Move 21: Red    (AI   ) → column 5, row 3  [nodes: 4,260  time: 42ms]
+Move 22: Yellow (AI   ) → column 2, row 1  [nodes: 3,955  time: 51ms]
+Move 23: Red    (AI   ) → column 2, row 2  [nodes: 3,659  time: 51ms]
+Move 24: Yellow (AI   ) → column 2, row 3  [nodes: 6,515  time: 72ms]
+Move 25: Red    (AI   ) → column 3, row 6  [nodes: 3,186  time: 45ms]
+Move 26: Yellow (AI   ) → column 1, row 2  [nodes: 4,032  time: 50ms]
+Move 27: Red    (AI   ) → column 5, row 4  [nodes: 2,998  time: 44ms]
+Move 28: Yellow (AI   ) → column 1, row 3  [nodes: 1,794  time: 30ms]
+Move 29: Red    (AI   ) → column 1, row 4  [nodes: 1,226  time: 18ms]
+Move 30: Yellow (AI   ) → column 2, row 4  [nodes: 746  time: 10ms]
+Move 31: Red    (AI   ) → column 1, row 5  [nodes: 322  time: 1ms]
+Move 32: Yellow (AI   ) → column 2, row 5  [nodes: 184  time: 1ms]
+Move 33: Red    (AI   ) → column 2, row 6  [nodes: 121  time: 2ms]
+Move 34: Yellow (AI   ) → column 5, row 5  [nodes: 55  time: 0ms]
+Move 35: Red    (AI   ) → column 5, row 6  [nodes: 37  time: 0ms]
+Move 36: Yellow (AI   ) → column 1, row 6  [nodes: 14  time: 0ms]
+Move 37: Red    (AI   ) → column 7, row 1  [nodes: 6  time: 0ms]
+Move 38: Yellow (AI   ) → column 7, row 2  [nodes: 5  time: 0ms]
+Move 39: Red    (AI   ) → column 7, row 3  [nodes: 4  time: 0ms]
+Move 40: Yellow (AI   ) → column 7, row 4  [nodes: 3  time: 0ms]
+Move 41: Red    (AI   ) → column 7, row 5  [nodes: 2  time: 0ms]
+Move 42: Yellow (AI   ) → column 7, row 6  [nodes: 1  time: 0ms]
+------------------------------------------------------------
+Result: Draw  (42 moves, 24.4s)
+AI stats: 863,462 total nodes  |  avg 20,558 nodes/move  |  avg 168ms/move
+
+============================================================
+Game 9  [2026-05-31 15:03:38]
+Mode: AI vs AI  |  Depth: 7  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 11,077  time: 70ms]
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 29,282  time: 244ms]
+Move  3: Red    (AI   ) → column 4, row 3  [nodes: 51,508  time: 359ms]
+Move  4: Yellow (AI   ) → column 4, row 4  [nodes: 41,933  time: 348ms]
+Move  5: Red    (AI   ) → column 4, row 5  [nodes: 85,708  time: 644ms]
+Move  6: Yellow (AI   ) → column 3, row 1  [nodes: 77,569  time: 597ms]
+Move  7: Red    (AI   ) → column 3, row 2  [nodes: 26,781  time: 204ms]
+Move  8: Yellow (AI   ) → column 3, row 3  [nodes: 35,887  time: 290ms]
+Move  9: Red    (AI   ) → column 3, row 4  [nodes: 48,514  time: 361ms]
+Move 10: Yellow (AI   ) → column 6, row 1  [nodes: 92,123  time: 722ms]
+Move 11: Red    (AI   ) → column 6, row 2  [nodes: 67,739  time: 552ms]
+Move 12: Yellow (AI   ) → column 6, row 3  [nodes: 73,518  time: 597ms]
+Move 13: Red    (AI   ) → column 6, row 4  [nodes: 58,897  time: 479ms]
+Move 14: Yellow (AI   ) → column 6, row 5  [nodes: 60,549  time: 480ms]
+Move 15: Red    (AI   ) → column 6, row 6  [nodes: 26,007  time: 222ms]
+Move 16: Yellow (AI   ) → column 4, row 6  [nodes: 11,625  time: 113ms]
+Move 17: Red    (AI   ) → column 3, row 5  [nodes: 6,895  time: 82ms]
+Move 18: Yellow (AI   ) → column 1, row 1  [nodes: 13,843  time: 121ms]
+Move 19: Red    (AI   ) → column 5, row 1  [nodes: 5,363  time: 68ms]
+Move 20: Yellow (AI   ) → column 5, row 2  [nodes: 5,519  time: 57ms]
+Move 21: Red    (AI   ) → column 5, row 3  [nodes: 4,260  time: 53ms]
+Move 22: Yellow (AI   ) → column 2, row 1  [nodes: 3,955  time: 43ms]
+Move 23: Red    (AI   ) → column 2, row 2  [nodes: 3,659  time: 52ms]
+Move 24: Yellow (AI   ) → column 2, row 3  [nodes: 6,515  time: 46ms]
+Move 25: Red    (AI   ) → column 3, row 6  [nodes: 3,186  time: 38ms]
+Move 26: Yellow (AI   ) → column 1, row 2  [nodes: 4,032  time: 45ms]
+Move 27: Red    (AI   ) → column 5, row 4  [nodes: 2,998  time: 36ms]
+Move 28: Yellow (AI   ) → column 1, row 3  [nodes: 1,794  time: 25ms]
+Move 29: Red    (AI   ) → column 1, row 4  [nodes: 1,226  time: 16ms]
+Move 30: Yellow (AI   ) → column 2, row 4  [nodes: 746  time: 13ms]
+Move 31: Red    (AI   ) → column 1, row 5  [nodes: 322  time: 3ms]
+Move 32: Yellow (AI   ) → column 2, row 5  [nodes: 184  time: 3ms]
+Move 33: Red    (AI   ) → column 2, row 6  [nodes: 121  time: 0ms]
+Move 34: Yellow (AI   ) → column 5, row 5  [nodes: 55  time: 1ms]
+Move 35: Red    (AI   ) → column 5, row 6  [nodes: 37  time: 0ms]
+Move 36: Yellow (AI   ) → column 1, row 6  [nodes: 14  time: 0ms]
+Move 37: Red    (AI   ) → column 7, row 1  [nodes: 6  time: 0ms]
+Move 38: Yellow (AI   ) → column 7, row 2  [nodes: 5  time: 0ms]
+Move 39: Red    (AI   ) → column 7, row 3  [nodes: 4  time: 0ms]
+Move 40: Yellow (AI   ) → column 7, row 4  [nodes: 3  time: 0ms]
+Move 41: Red    (AI   ) → column 7, row 5  [nodes: 2  time: 0ms]
+Move 42: Yellow (AI   ) → column 7, row 6  [nodes: 1  time: 0ms]
+------------------------------------------------------------
+Result: Draw  (42 moves, 24.3s)
+AI stats: 863,462 total nodes  |  avg 20,558 nodes/move  |  avg 166ms/move
+
+============================================================
+Game 10  [2026-05-31 15:04:09]
+Mode: Human vs AI  |  Depth: 7  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (Human) → column 4, row 1
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 29,282  time: 248ms]
+Move  3: Red    (Human) → column 5, row 1
+Move  4: Yellow (AI   ) → column 3, row 1  [nodes: 127,820  time: 1025ms]
+Move  5: Red    (Human) → column 3, row 2
+Move  6: Yellow (AI   ) → column 4, row 3  [nodes: 77,842  time: 639ms]
+Move  7: Red    (Human) → column 4, row 4
+Move  8: Yellow (AI   ) → column 7, row 1  [nodes: 120,105  time: 961ms]
+Move  9: Red    (Human) → column 6, row 1
+Move 10: Yellow (AI   ) → column 3, row 3  [nodes: 57,758  time: 435ms]
+Move 11: Red    (Human) → column 6, row 2
+Move 12: Yellow (AI   ) → column 6, row 3  [nodes: 47,280  time: 352ms]
+Move 13: Red    (Human) → column 7, row 2
+Move 14: Yellow (AI   ) → column 6, row 4  [nodes: 43,252  time: 305ms]
+Move 15: Red    (Human) → column 2, row 1
+Move 16: Yellow (AI   ) → column 6, row 5  [nodes: 40,687  time: 267ms]
+Move 17: Red    (Human) → column 6, row 6
+Move 18: Yellow (AI   ) → column 7, row 3  [nodes: 12,256  time: 104ms]
+Move 19: Red    (Human) → column 7, row 4
+Move 20: Yellow (AI   ) → column 4, row 5  [nodes: 11,398  time: 87ms]
+Move 21: Red    (Human) → column 2, row 2
+Move 22: Yellow (AI   ) → column 2, row 3  [nodes: 9,859  time: 78ms]
+Move 23: Red    (Human) → column 3, row 4
+Move 24: Yellow (AI   ) → column 3, row 5  [nodes: 4,105  time: 38ms]
+Move 25: Red    (Human) → column 2, row 4
+Move 26: Yellow (AI   ) → column 3, row 6  [nodes: 1,746  time: 19ms]
+Move 27: Red    (Human) → column 2, row 5
+Move 28: Yellow (AI   ) → column 5, row 2  [nodes: 330  time: 2ms]
+Move 29: Red    (Human) → column 5, row 3
+Move 30: Yellow (AI   ) → column 5, row 4  [nodes: 34  time: 0ms]
+------------------------------------------------------------
+Result: Yellow wins!  (30 moves, 77.1s)
+AI stats: 583,754 total nodes  |  avg 38,916 nodes/move  |  avg 304ms/move
+
+============================================================
+Game 11  [2026-05-31 21:45:52]
+Mode: AI vs AI  |  Depth: 7  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 11,077  time: 61ms]
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 29,282  time: 238ms]
+Move  3: Red    (AI   ) → column 4, row 3  [nodes: 51,508  time: 333ms]
+Move  4: Yellow (AI   ) → column 4, row 4  [nodes: 41,933  time: 335ms]
+Move  5: Red    (AI   ) → column 4, row 5  [nodes: 85,708  time: 603ms]
+Move  6: Yellow (AI   ) → column 3, row 1  [nodes: 77,569  time: 570ms]
+Move  7: Red    (AI   ) → column 3, row 2  [nodes: 26,781  time: 182ms]
+Move  8: Yellow (AI   ) → column 3, row 3  [nodes: 35,887  time: 266ms]
+Move  9: Red    (AI   ) → column 3, row 4  [nodes: 48,514  time: 349ms]
+Move 10: Yellow (AI   ) → column 6, row 1  [nodes: 92,123  time: 686ms]
+Move 11: Red    (AI   ) → column 6, row 2  [nodes: 67,739  time: 517ms]
+Move 12: Yellow (AI   ) → column 6, row 3  [nodes: 73,518  time: 581ms]
+Move 13: Red    (AI   ) → column 6, row 4  [nodes: 58,897  time: 464ms]
+Move 14: Yellow (AI   ) → column 6, row 5  [nodes: 60,549  time: 471ms]
+Move 15: Red    (AI   ) → column 6, row 6  [nodes: 26,007  time: 218ms]
+Move 16: Yellow (AI   ) → column 4, row 6  [nodes: 11,625  time: 108ms]
+Move 17: Red    (AI   ) → column 3, row 5  [nodes: 6,895  time: 76ms]
+Move 18: Yellow (AI   ) → column 1, row 1  [nodes: 13,843  time: 123ms]
+Move 19: Red    (AI   ) → column 5, row 1  [nodes: 5,363  time: 64ms]
+Move 20: Yellow (AI   ) → column 5, row 2  [nodes: 5,519  time: 59ms]
+Move 21: Red    (AI   ) → column 5, row 3  [nodes: 4,260  time: 48ms]
+Move 22: Yellow (AI   ) → column 2, row 1  [nodes: 3,955  time: 43ms]
+Move 23: Red    (AI   ) → column 2, row 2  [nodes: 3,659  time: 47ms]
+Move 24: Yellow (AI   ) → column 2, row 3  [nodes: 6,515  time: 67ms]
+Move 25: Red    (AI   ) → column 3, row 6  [nodes: 3,186  time: 37ms]
+Move 26: Yellow (AI   ) → column 1, row 2  [nodes: 4,032  time: 48ms]
+Move 27: Red    (AI   ) → column 5, row 4  [nodes: 2,998  time: 34ms]
+Move 28: Yellow (AI   ) → column 1, row 3  [nodes: 1,794  time: 25ms]
+Move 29: Red    (AI   ) → column 1, row 4  [nodes: 1,226  time: 16ms]
+Move 30: Yellow (AI   ) → column 2, row 4  [nodes: 746  time: 16ms]
+Move 31: Red    (AI   ) → column 1, row 5  [nodes: 322  time: 8ms]
+Move 32: Yellow (AI   ) → column 2, row 5  [nodes: 184  time: 3ms]
+Move 33: Red    (AI   ) → column 2, row 6  [nodes: 121  time: 2ms]
+Move 34: Yellow (AI   ) → column 5, row 5  [nodes: 55  time: 0ms]
+Move 35: Red    (AI   ) → column 5, row 6  [nodes: 37  time: 0ms]
+Move 36: Yellow (AI   ) → column 1, row 6  [nodes: 14  time: 0ms]
+Move 37: Red    (AI   ) → column 7, row 1  [nodes: 6  time: 0ms]
+Move 38: Yellow (AI   ) → column 7, row 2  [nodes: 5  time: 0ms]
+Move 39: Red    (AI   ) → column 7, row 3  [nodes: 4  time: 0ms]
+Move 40: Yellow (AI   ) → column 7, row 4  [nodes: 3  time: 0ms]
+Move 41: Red    (AI   ) → column 7, row 5  [nodes: 2  time: 0ms]
+Move 42: Yellow (AI   ) → column 7, row 6  [nodes: 1  time: 0ms]
+------------------------------------------------------------
+Result: Draw  (42 moves, 25.3s)
+AI stats: 863,462 total nodes  |  avg 20,558 nodes/move  |  avg 159ms/move
+
+============================================================
+Game 12  [2026-05-31 21:46:19]
+Mode: Human vs AI  |  Depth: 3  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (Human) → column 5, row 1
+Move  2: Yellow (AI   ) → column 4, row 1  [nodes: 198  time: 8ms]
+Move  3: Red    (Human) → column 3, row 1
+Move  4: Yellow (AI   ) → column 4, row 2  [nodes: 181  time: 3ms]
+Move  5: Red    (Human) → column 4, row 3
+Move  6: Yellow (AI   ) → column 4, row 4  [nodes: 322  time: 5ms]
+Move  7: Red    (Human) → column 5, row 2
+Move  8: Yellow (AI   ) → column 5, row 3  [nodes: 449  time: 10ms]
+Move  9: Red    (Human) → column 3, row 2
+Move 10: Yellow (AI   ) → column 5, row 4  [nodes: 459  time: 10ms]
+Move 11: Red    (Human) → column 5, row 5
+Move 12: Yellow (AI   ) → column 4, row 5  [nodes: 357  time: 12ms]
+Move 13: Red    (Human) → column 6, row 1
+Move 14: Yellow (AI   ) → column 6, row 2  [nodes: 614  time: 16ms]
+Move 15: Red    (Human) → column 6, row 3
+Move 16: Yellow (AI   ) → column 7, row 1  [nodes: 638  time: 17ms]
+------------------------------------------------------------
+Result: Yellow wins!  (16 moves, 17.7s)
+AI stats: 3,218 total nodes  |  avg 402 nodes/move  |  avg 10ms/move
+
+============================================================
+Game 13  [2026-05-31 21:46:43]
+Mode: Human vs AI  |  Depth: 3  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (Human) → column 4, row 1
+Move  2: Yellow (AI   ) → column 2, row 1  [nodes: 373  time: 12ms]
+Move  3: Red    (Human) → column 5, row 1
+Move  4: Yellow (AI   ) → column 6, row 1  [nodes: 519  time: 15ms]
+Move  5: Red    (Human) → column 2, row 2
+Move  6: Yellow (AI   ) → column 4, row 2  [nodes: 276  time: 10ms]
+Move  7: Red    (Human) → column 4, row 3
+Move  8: Yellow (AI   ) → column 5, row 2  [nodes: 396  time: 14ms]
+Move  9: Red    (Human) → column 6, row 2
+Move 10: Yellow (AI   ) → column 5, row 3  [nodes: 380  time: 14ms]
+Move 11: Red    (Human) → column 3, row 1
+Move 12: Yellow (AI   ) → column 5, row 4  [nodes: 316  time: 11ms]
+Move 13: Red    (Human) → column 5, row 5
+Move 14: Yellow (AI   ) → column 4, row 4  [nodes: 229  time: 10ms]
+Move 15: Red    (Human) → column 3, row 2
+Move 16: Yellow (AI   ) → column 6, row 3  [nodes: 496  time: 18ms]
+Move 17: Red    (Human) → column 2, row 3
+Move 18: Yellow (AI   ) → column 6, row 4  [nodes: 373  time: 4ms]
+Move 19: Red    (Human) → column 6, row 5
+Move 20: Yellow (AI   ) → column 4, row 5  [nodes: 213  time: 8ms]
+Move 21: Red    (Human) → column 1, row 1
+Move 22: Yellow (AI   ) → column 2, row 4  [nodes: 387  time: 13ms]
+Move 23: Red    (Human) → column 1, row 2
+Move 24: Yellow (AI   ) → column 3, row 3  [nodes: 514  time: 14ms]
+Move 25: Red    (Human) → column 3, row 4
+Move 26: Yellow (AI   ) → column 3, row 5  [nodes: 417  time: 13ms]
+Move 27: Red    (Human) → column 1, row 3
+Move 28: Yellow (AI   ) → column 3, row 6  [nodes: 92  time: 3ms]
+------------------------------------------------------------
+Result: Yellow wins!  (28 moves, 72.6s)
+AI stats: 4,981 total nodes  |  avg 355 nodes/move  |  avg 11ms/move
+
+============================================================
+Game 14  [2026-05-31 21:48:01]
+Mode: Human vs AI  |  Depth: 3  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (Human) → column 4, row 1
+Move  2: Yellow (AI   ) → column 2, row 1  [nodes: 373  time: 2ms]
+Move  3: Red    (Human) → column 4, row 2
+Move  4: Yellow (AI   ) → column 4, row 3  [nodes: 330  time: 9ms]
+Move  5: Red    (Human) → column 3, row 1
+Move  6: Yellow (AI   ) → column 3, row 2  [nodes: 438  time: 12ms]
+Move  7: Red    (Human) → column 6, row 1
+Move  8: Yellow (AI   ) → column 5, row 1  [nodes: 365  time: 13ms]
+Move  9: Red    (Human) → column 6, row 2
+Move 10: Yellow (AI   ) → column 6, row 3  [nodes: 634  time: 20ms]
+Move 11: Red    (Human) → column 5, row 2
+Move 12: Yellow (AI   ) → column 3, row 3  [nodes: 328  time: 7ms]
+Move 13: Red    (Human) → column 5, row 3
+Move 14: Yellow (AI   ) → column 5, row 4  [nodes: 217  time: 4ms]
+------------------------------------------------------------
+Result: Yellow wins!  (14 moves, 37.9s)
+AI stats: 2,685 total nodes  |  avg 383 nodes/move  |  avg 9ms/move
+
+============================================================
+Game 15  [2026-05-31 21:48:40]
+Mode: Human vs AI  |  Depth: 3  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (Human) → column 5, row 1
+Move  2: Yellow (AI   ) → column 4, row 1  [nodes: 198  time: 2ms]
+Move  3: Red    (Human) → column 4, row 2
+Move  4: Yellow (AI   ) → column 4, row 3  [nodes: 210  time: 3ms]
+Move  5: Red    (Human) → column 5, row 2
+Move  6: Yellow (AI   ) → column 5, row 3  [nodes: 340  time: 7ms]
+Move  7: Red    (Human) → column 3, row 1
+Move  8: Yellow (AI   ) → column 3, row 2  [nodes: 346  time: 12ms]
+Move  9: Red    (Human) → column 3, row 3
+Move 10: Yellow (AI   ) → column 5, row 4  [nodes: 329  time: 12ms]
+Move 11: Red    (Human) → column 2, row 1
+Move 12: Yellow (AI   ) → column 4, row 4  [nodes: 253  time: 8ms]
+Move 13: Red    (Human) → column 2, row 2
+Move 14: Yellow (AI   ) → column 3, row 4  [nodes: 233  time: 4ms]
+Move 15: Red    (Human) → column 6, row 1
+Move 16: Yellow (AI   ) → column 6, row 2  [nodes: 334  time: 10ms]
+Move 17: Red    (Human) → column 7, row 1
+Move 18: Yellow (AI   ) → column 3, row 5  [nodes: 98  time: 2ms]
+------------------------------------------------------------
+Result: Yellow wins!  (18 moves, 25.2s)
+AI stats: 2,341 total nodes  |  avg 260 nodes/move  |  avg 6ms/move
+
+============================================================
+Game 16  [2026-05-31 22:13:19]
+Mode: AI vs AI  |  Depth: 7  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 11,077  time: 413ms]
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 29,282  time: 1424ms]
+Move  3: Red    (AI   ) → column 4, row 3  [nodes: 51,508  time: 2279ms]
+Move  4: Yellow (AI   ) → column 4, row 4  [nodes: 41,933  time: 2042ms]
+Move  5: Red    (AI   ) → column 4, row 5  [nodes: 85,708  time: 4108ms]
+Move  6: Yellow (AI   ) → column 3, row 1  [nodes: 77,569  time: 3767ms]
+Move  7: Red    (AI   ) → column 3, row 2  [nodes: 26,781  time: 1226ms]
+Move  8: Yellow (AI   ) → column 3, row 3  [nodes: 35,887  time: 1688ms]
+Move  9: Red    (AI   ) → column 3, row 4  [nodes: 48,514  time: 2295ms]
+Move 10: Yellow (AI   ) → column 6, row 1  [nodes: 92,123  time: 4519ms]
+Move 11: Red    (AI   ) → column 6, row 2  [nodes: 67,739  time: 3400ms]
+Move 12: Yellow (AI   ) → column 6, row 3  [nodes: 73,518  time: 3729ms]
+Move 13: Red    (AI   ) → column 6, row 4  [nodes: 58,897  time: 2964ms]
+Move 14: Yellow (AI   ) → column 6, row 5  [nodes: 60,549  time: 3047ms]
+Move 15: Red    (AI   ) → column 6, row 6  [nodes: 26,007  time: 1321ms]
+Move 16: Yellow (AI   ) → column 4, row 6  [nodes: 11,625  time: 588ms]
+Move 17: Red    (AI   ) → column 3, row 5  [nodes: 6,895  time: 353ms]
+Move 18: Yellow (AI   ) → column 1, row 1  [nodes: 13,843  time: 677ms]
+Move 19: Red    (AI   ) → column 5, row 1  [nodes: 5,363  time: 247ms]
+Move 20: Yellow (AI   ) → column 5, row 2  [nodes: 5,519  time: 262ms]
+Move 21: Red    (AI   ) → column 5, row 3  [nodes: 4,260  time: 211ms]
+Move 22: Yellow (AI   ) → column 2, row 1  [nodes: 3,955  time: 192ms]
+Move 23: Red    (AI   ) → column 2, row 2  [nodes: 3,659  time: 197ms]
+Move 24: Yellow (AI   ) → column 2, row 3  [nodes: 6,515  time: 320ms]
+Move 25: Red    (AI   ) → column 3, row 6  [nodes: 3,186  time: 176ms]
+Move 26: Yellow (AI   ) → column 1, row 2  [nodes: 4,032  time: 214ms]
+Move 27: Red    (AI   ) → column 5, row 4  [nodes: 2,998  time: 159ms]
+Move 28: Yellow (AI   ) → column 1, row 3  [nodes: 1,794  time: 112ms]
+Move 29: Red    (AI   ) → column 1, row 4  [nodes: 1,226  time: 80ms]
+Move 30: Yellow (AI   ) → column 2, row 4  [nodes: 746  time: 49ms]
+Move 31: Red    (AI   ) → column 1, row 5  [nodes: 322  time: 24ms]
+Move 32: Yellow (AI   ) → column 2, row 5  [nodes: 184  time: 17ms]
+Move 33: Red    (AI   ) → column 2, row 6  [nodes: 121  time: 16ms]
+Move 34: Yellow (AI   ) → column 5, row 5  [nodes: 55  time: 8ms]
+Move 35: Red    (AI   ) → column 5, row 6  [nodes: 37  time: 8ms]
+Move 36: Yellow (AI   ) → column 1, row 6  [nodes: 14  time: 0ms]
+Move 37: Red    (AI   ) → column 7, row 1  [nodes: 6  time: 0ms]
+Move 38: Yellow (AI   ) → column 7, row 2  [nodes: 5  time: 0ms]
+Move 39: Red    (AI   ) → column 7, row 3  [nodes: 4  time: 1ms]
+Move 40: Yellow (AI   ) → column 7, row 4  [nodes: 3  time: 0ms]
+Move 41: Red    (AI   ) → column 7, row 5  [nodes: 2  time: 0ms]
+Move 42: Yellow (AI   ) → column 7, row 6  [nodes: 1  time: 0ms]
+------------------------------------------------------------
+Result: Draw  (42 moves, 60.9s)
+AI stats: 863,462 total nodes  |  avg 20,558 nodes/move  |  avg 1003ms/move
+
+============================================================
+Game 17  [2026-06-02 21:52:27]
+Mode: AI vs AI  |  Depth: 7  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 14,702  time: 489ms]
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 37,785  time: 1479ms]
+Move  3: Red    (AI   ) → column 4, row 3  [nodes: 62,289  time: 2320ms]
+Move  4: Yellow (AI   ) → column 3, row 1  [nodes: 90,804  time: 3503ms]
+Move  5: Red    (AI   ) → column 4, row 4  [nodes: 47,247  time: 1850ms]
+Move  6: Yellow (AI   ) → column 4, row 5  [nodes: 39,054  time: 1511ms]
+Move  7: Red    (AI   ) → column 3, row 2  [nodes: 41,648  time: 1553ms]
+Move  8: Yellow (AI   ) → column 6, row 1  [nodes: 82,560  time: 3111ms]
+Move  9: Red    (AI   ) → column 3, row 3  [nodes: 24,471  time: 930ms]
+Move 10: Yellow (AI   ) → column 1, row 1  [nodes: 98,744  time: 3845ms]
+Move 11: Red    (AI   ) → column 3, row 4  [nodes: 19,903  time: 803ms]
+Move 12: Yellow (AI   ) → column 3, row 5  [nodes: 19,841  time: 815ms]
+Move 13: Red    (AI   ) → column 2, row 1  [nodes: 39,363  time: 1571ms]
+Move 14: Yellow (AI   ) → column 6, row 2  [nodes: 58,826  time: 2198ms]
+Move 15: Red    (AI   ) → column 2, row 2  [nodes: 52,670  time: 2065ms]
+Move 16: Yellow (AI   ) → column 2, row 3  [nodes: 64,824  time: 2339ms]
+Move 17: Red    (AI   ) → column 2, row 4  [nodes: 48,886  time: 1902ms]
+Move 18: Yellow (AI   ) → column 3, row 6  [nodes: 50,895  time: 1909ms]
+Move 19: Red    (AI   ) → column 6, row 3  [nodes: 12,749  time: 494ms]
+Move 20: Yellow (AI   ) → column 2, row 5  [nodes: 11,513  time: 417ms]
+Move 21: Red    (AI   ) → column 6, row 4  [nodes: 7,204  time: 272ms]
+Move 22: Yellow (AI   ) → column 4, row 6  [nodes: 3,966  time: 147ms]
+Move 23: Red    (AI   ) → column 5, row 1  [nodes: 1,042  time: 51ms]
+Move 24: Yellow (AI   ) → column 2, row 6  [nodes: 375  time: 14ms]
+Move 25: Red    (AI   ) → column 5, row 2  [nodes: 226  time: 16ms]
+Move 26: Yellow (AI   ) → column 5, row 3  [nodes: 34  time: 2ms]
+Move 27: Red    (AI   ) → column 5, row 4  [nodes: 27  time: 1ms]
+------------------------------------------------------------
+Result: Red wins!  (27 moves, 47.5s)
+AI stats: 931,648 total nodes  |  avg 34,505 nodes/move  |  avg 1318ms/move
+
+============================================================
+Game 18  [2026-06-02 21:53:21]
+Mode: AI vs AI  |  Depth: 7  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 14,702  time: 498ms]
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 37,785  time: 1496ms]
+Move  3: Red    (AI   ) → column 4, row 3  [nodes: 62,289  time: 2375ms]
+Move  4: Yellow (AI   ) → column 3, row 1  [nodes: 90,804  time: 3569ms]
+Move  5: Red    (AI   ) → column 4, row 4  [nodes: 47,247  time: 1865ms]
+Move  6: Yellow (AI   ) → column 4, row 5  [nodes: 39,054  time: 1577ms]
+Move  7: Red    (AI   ) → column 3, row 2  [nodes: 41,648  time: 1609ms]
+Move  8: Yellow (AI   ) → column 6, row 1  [nodes: 82,560  time: 3262ms]
+Move  9: Red    (AI   ) → column 3, row 3  [nodes: 24,471  time: 953ms]
+Move 10: Yellow (AI   ) → column 1, row 1  [nodes: 98,744  time: 3982ms]
+Move 11: Red    (AI   ) → column 3, row 4  [nodes: 19,903  time: 820ms]
+Move 12: Yellow (AI   ) → column 3, row 5  [nodes: 19,841  time: 843ms]
+Move 13: Red    (AI   ) → column 2, row 1  [nodes: 39,363  time: 1627ms]
+Move 14: Yellow (AI   ) → column 6, row 2  [nodes: 58,826  time: 2255ms]
+Move 15: Red    (AI   ) → column 2, row 2  [nodes: 52,670  time: 2095ms]
+Move 16: Yellow (AI   ) → column 2, row 3  [nodes: 64,824  time: 2402ms]
+Move 17: Red    (AI   ) → column 2, row 4  [nodes: 48,886  time: 1941ms]
+Move 18: Yellow (AI   ) → column 3, row 6  [nodes: 50,895  time: 1914ms]
+Move 19: Red    (AI   ) → column 6, row 3  [nodes: 12,749  time: 492ms]
+Move 20: Yellow (AI   ) → column 2, row 5  [nodes: 11,513  time: 407ms]
+Move 21: Red    (AI   ) → column 6, row 4  [nodes: 7,204  time: 269ms]
+Move 22: Yellow (AI   ) → column 4, row 6  [nodes: 3,966  time: 153ms]
+Move 23: Red    (AI   ) → column 5, row 1  [nodes: 1,042  time: 48ms]
+Move 24: Yellow (AI   ) → column 2, row 6  [nodes: 375  time: 23ms]
+Move 25: Red    (AI   ) → column 5, row 2  [nodes: 226  time: 17ms]
+Move 26: Yellow (AI   ) → column 5, row 3  [nodes: 34  time: 4ms]
+Move 27: Red    (AI   ) → column 5, row 4  [nodes: 27  time: 3ms]
+------------------------------------------------------------
+Result: Red wins!  (27 moves, 48.3s)
+AI stats: 931,648 total nodes  |  avg 34,505 nodes/move  |  avg 1351ms/move
+
+============================================================
+Game 19  [2026-06-02 21:54:28]
+Mode: Human vs AI  |  Depth: 3  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (Human) → column 4, row 1
+Move  2: Yellow (AI   ) → column 2, row 1  [nodes: 459  time: 46ms]
+Move  3: Red    (Human) → column 4, row 2
+Move  4: Yellow (AI   ) → column 4, row 3  [nodes: 365  time: 37ms]
+Move  5: Red    (Human) → column 6, row 1
+Move  6: Yellow (AI   ) → column 5, row 1  [nodes: 833  time: 61ms]
+Move  7: Red    (Human) → column 6, row 2
+Move  8: Yellow (AI   ) → column 2, row 2  [nodes: 579  time: 53ms]
+Move  9: Red    (Human) → column 1, row 1
+Move 10: Yellow (AI   ) → column 5, row 2  [nodes: 667  time: 58ms]
+Move 11: Red    (Human) → column 1, row 2
+Move 12: Yellow (AI   ) → column 2, row 3  [nodes: 653  time: 55ms]
+Move 13: Red    (Human) → column 2, row 4
+Move 14: Yellow (AI   ) → column 5, row 3  [nodes: 775  time: 65ms]
+Move 15: Red    (Human) → column 5, row 4
+Move 16: Yellow (AI   ) → column 6, row 3  [nodes: 890  time: 73ms]
+Move 17: Red    (Human) → column 1, row 3
+Move 18: Yellow (AI   ) → column 1, row 4  [nodes: 1,197  time: 58ms]
+Move 19: Red    (Human) → column 1, row 5
+Move 20: Yellow (AI   ) → column 4, row 4  [nodes: 262  time: 34ms]
+Move 21: Red    (Human) → column 7, row 1
+Move 22: Yellow (AI   ) → column 2, row 5  [nodes: 650  time: 55ms]
+Move 23: Red    (Human) → column 7, row 2
+Move 24: Yellow (AI   ) → column 7, row 3  [nodes: 120  time: 17ms]
+------------------------------------------------------------
+Result: Yellow wins!  (24 moves, 97.1s)
+AI stats: 7,450 total nodes  |  avg 620 nodes/move  |  avg 51ms/move
+
+============================================================
+Game 20  [2026-06-02 21:56:12]
+Mode: Human vs AI  |  Depth: 7  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (Human) → column 4, row 1
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 37,785  time: 1459ms]
+Move  3: Red    (Human) → column 4, row 3
+Move  4: Yellow (AI   ) → column 3, row 1  [nodes: 90,804  time: 3442ms]
+Move  5: Red    (Human) → column 6, row 1
+Move  6: Yellow (AI   ) → column 7, row 1  [nodes: 214,695  time: 8315ms]
+Move  7: Red    (Human) → column 7, row 2
+Move  8: Yellow (AI   ) → column 4, row 4  [nodes: 49,347  time: 2039ms]
+Move  9: Red    (Human) → column 6, row 2
+Move 10: Yellow (AI   ) → column 6, row 3  [nodes: 124,623  time: 5113ms]
+Move 11: Red    (Human) → column 7, row 3
+Move 12: Yellow (AI   ) → column 6, row 4  [nodes: 240,936  time: 9891ms]
+Move 13: Red    (Human) → column 3, row 2
+Move 14: Yellow (AI   ) → column 7, row 4  [nodes: 202,469  time: 7979ms]
+Move 15: Red    (Human) → column 2, row 1
+Move 16: Yellow (AI   ) → column 5, row 1  [nodes: 43,600  time: 1707ms]
+Move 17: Red    (Human) → column 5, row 2
+Move 18: Yellow (AI   ) → column 5, row 3  [nodes: 3,674  time: 158ms]
+------------------------------------------------------------
+Result: Yellow wins!  (18 moves, 104.1s)
+AI stats: 1,007,933 total nodes  |  avg 111,992 nodes/move  |  avg 4455ms/move
+
+============================================================
+Game 21  [2026-06-02 21:58:03]
+Mode: Human vs AI  |  Depth: 2  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (Human) → column 4, row 1
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 100  time: 18ms]
+Move  3: Red    (Human) → column 5, row 1
+Move  4: Yellow (AI   ) → column 3, row 1  [nodes: 143  time: 23ms]
+Move  5: Red    (Human) → column 5, row 2
+Move  6: Yellow (AI   ) → column 5, row 3  [nodes: 140  time: 18ms]
+Move  7: Red    (Human) → column 6, row 1
+Move  8: Yellow (AI   ) → column 7, row 1  [nodes: 259  time: 28ms]
+Move  9: Red    (Human) → column 6, row 2
+Move 10: Yellow (AI   ) → column 4, row 3  [nodes: 118  time: 13ms]
+Move 11: Red    (Human) → column 7, row 2
+Move 12: Yellow (AI   ) → column 6, row 3  [nodes: 156  time: 23ms]
+Move 13: Red    (Human) → column 7, row 3
+Move 14: Yellow (AI   ) → column 6, row 4  [nodes: 67  time: 10ms]
+------------------------------------------------------------
+Result: Yellow wins!  (14 moves, 20.9s)
+AI stats: 983 total nodes  |  avg 140 nodes/move  |  avg 19ms/move
+
+============================================================
+Game 22  [2026-06-02 21:58:26]
+Mode: Human vs AI  |  Depth: 3  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (Human) → column 3, row 1
+Move  2: Yellow (AI   ) → column 5, row 1  [nodes: 286  time: 29ms]
+Move  3: Red    (Human) → column 5, row 2
+Move  4: Yellow (AI   ) → column 3, row 2  [nodes: 372  time: 35ms]
+Move  5: Red    (Human) → column 5, row 3
+Move  6: Yellow (AI   ) → column 5, row 4  [nodes: 531  time: 51ms]
+Move  7: Red    (Human) → column 2, row 1
+Move  8: Yellow (AI   ) → column 1, row 1  [nodes: 316  time: 25ms]
+Move  9: Red    (Human) → column 6, row 1
+Move 10: Yellow (AI   ) → column 3, row 3  [nodes: 568  time: 49ms]
+Move 11: Red    (Human) → column 2, row 2
+Move 12: Yellow (AI   ) → column 3, row 4  [nodes: 438  time: 34ms]
+Move 13: Red    (Human) → column 3, row 5
+Move 14: Yellow (AI   ) → column 6, row 2  [nodes: 819  time: 67ms]
+Move 15: Red    (Human) → column 6, row 3
+Move 16: Yellow (AI   ) → column 6, row 4  [nodes: 605  time: 53ms]
+Move 17: Red    (Human) → column 6, row 5
+Move 18: Yellow (AI   ) → column 4, row 1  [nodes: 294  time: 28ms]
+Move 19: Red    (Human) → column 5, row 5
+Move 20: Yellow (AI   ) → column 4, row 2  [nodes: 462  time: 46ms]
+Move 21: Red    (Human) → column 1, row 2
+Move 22: Yellow (AI   ) → column 2, row 3  [nodes: 457  time: 23ms]
+Move 23: Red    (Human) → column 2, row 4
+Move 24: Yellow (AI   ) → column 4, row 3  [nodes: 116  time: 11ms]
+Move 25: Red    (Human) → column 4, row 4
+Move 26: Yellow (AI   ) → column 1, row 3  [nodes: 96  time: 13ms]
+------------------------------------------------------------
+Result: Yellow wins!  (26 moves, 74.6s)
+AI stats: 5,360 total nodes  |  avg 412 nodes/move  |  avg 35ms/move
+
+============================================================
+Game 23  [2026-06-02 21:59:46]
+Mode: Human vs AI  |  Depth: 2  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (Human) → column 4, row 1
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 100  time: 15ms]
+Move  3: Red    (Human) → column 5, row 1
+Move  4: Yellow (AI   ) → column 3, row 1  [nodes: 143  time: 14ms]
+Move  5: Red    (Human) → column 4, row 3
+Move  6: Yellow (AI   ) → column 3, row 2  [nodes: 132  time: 15ms]
+Move  7: Red    (Human) → column 3, row 3
+Move  8: Yellow (AI   ) → column 5, row 2  [nodes: 186  time: 27ms]
+Move  9: Red    (Human) → column 5, row 3
+Move 10: Yellow (AI   ) → column 4, row 4  [nodes: 138  time: 18ms]
+Move 11: Red    (Human) → column 7, row 1
+Move 12: Yellow (AI   ) → column 6, row 1  [nodes: 214  time: 25ms]
+Move 13: Red    (Human) → column 6, row 2
+Move 14: Yellow (AI   ) → column 6, row 3  [nodes: 170  time: 20ms]
+Move 15: Red    (Human) → column 1, row 1
+Move 16: Yellow (AI   ) → column 1, row 2  [nodes: 198  time: 30ms]
+Move 17: Red    (Human) → column 1, row 3
+Move 18: Yellow (AI   ) → column 5, row 4  [nodes: 181  time: 22ms]
+Move 19: Red    (Human) → column 7, row 2
+Move 20: Yellow (AI   ) → column 3, row 4  [nodes: 164  time: 22ms]
+Move 21: Red    (Human) → column 6, row 4
+Move 22: Yellow (AI   ) → column 2, row 1  [nodes: 175  time: 12ms]
+Move 23: Red    (Human) → column 2, row 2
+Move 24: Yellow (AI   ) → column 2, row 3  [nodes: 109  time: 15ms]
+Move 25: Red    (Human) → column 2, row 4
+Move 26: Yellow (AI   ) → column 4, row 5  [nodes: 55  time: 13ms]
+------------------------------------------------------------
+Result: Yellow wins!  (26 moves, 98.2s)
+AI stats: 1,965 total nodes  |  avg 151 nodes/move  |  avg 19ms/move
+
+============================================================
+Game 24  [2026-06-02 22:01:29]
+Mode: Human vs AI  |  Depth: 1  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (Human) → column 4, row 1
+Move  2: Yellow (AI   ) → column 3, row 1  [nodes: 26  time: 4ms]
+Move  3: Red    (Human) → column 4, row 2
+Move  4: Yellow (AI   ) → column 4, row 3  [nodes: 20  time: 2ms]
+Move  5: Red    (Human) → column 3, row 2
+Move  6: Yellow (AI   ) → column 3, row 3  [nodes: 26  time: 5ms]
+Move  7: Red    (Human) → column 5, row 1
+Move  8: Yellow (AI   ) → column 7, row 1  [nodes: 42  time: 9ms]
+Move  9: Red    (Human) → column 6, row 1
+Move 10: Yellow (AI   ) → column 5, row 2  [nodes: 32  time: 10ms]
+Move 11: Red    (Human) → column 6, row 2
+Move 12: Yellow (AI   ) → column 6, row 3  [nodes: 44  time: 12ms]
+Move 13: Red    (Human) → column 5, row 3
+Move 14: Yellow (AI   ) → column 4, row 4  [nodes: 20  time: 5ms]
+Move 15: Red    (Human) → column 1, row 1
+Move 16: Yellow (AI   ) → column 3, row 4  [nodes: 26  time: 3ms]
+Move 17: Red    (Human) → column 1, row 2
+Move 18: Yellow (AI   ) → column 5, row 4  [nodes: 31  time: 8ms]
+Move 19: Red    (Human) → column 6, row 4
+Move 20: Yellow (AI   ) → column 4, row 5  [nodes: 20  time: 4ms]
+Move 21: Red    (Human) → column 7, row 2
+Move 22: Yellow (AI   ) → column 4, row 6  [nodes: 13  time: 0ms]
+------------------------------------------------------------
+Result: Yellow wins!  (22 moves, 43.2s)
+AI stats: 300 total nodes  |  avg 27 nodes/move  |  avg 5ms/move
+
+============================================================
+Game 25  [2026-06-02 22:02:20]
+Mode: AI vs AI  |  Depth: 3  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 199  time: 14ms]
+Move  2: Yellow (AI   ) → column 2, row 1  [nodes: 459  time: 46ms]
+Move  3: Red    (AI   ) → column 5, row 1  [nodes: 410  time: 41ms]
+Move  4: Yellow (AI   ) → column 6, row 1  [nodes: 537  time: 44ms]
+Move  5: Red    (AI   ) → column 4, row 2  [nodes: 238  time: 25ms]
+Move  6: Yellow (AI   ) → column 5, row 2  [nodes: 427  time: 36ms]
+Move  7: Red    (AI   ) → column 4, row 3  [nodes: 138  time: 16ms]
+Move  8: Yellow (AI   ) → column 4, row 4  [nodes: 146  time: 21ms]
+Move  9: Red    (AI   ) → column 5, row 3  [nodes: 499  time: 50ms]
+Move 10: Yellow (AI   ) → column 5, row 4  [nodes: 664  time: 59ms]
+Move 11: Red    (AI   ) → column 2, row 2  [nodes: 597  time: 53ms]
+Move 12: Yellow (AI   ) → column 4, row 5  [nodes: 452  time: 47ms]
+Move 13: Red    (AI   ) → column 3, row 1  [nodes: 425  time: 37ms]
+Move 14: Yellow (AI   ) → column 2, row 3  [nodes: 534  time: 45ms]
+Move 15: Red    (AI   ) → column 2, row 4  [nodes: 585  time: 54ms]
+Move 16: Yellow (AI   ) → column 5, row 5  [nodes: 547  time: 47ms]
+Move 17: Red    (AI   ) → column 4, row 6  [nodes: 446  time: 43ms]
+Move 18: Yellow (AI   ) → column 5, row 6  [nodes: 232  time: 28ms]
+Move 19: Red    (AI   ) → column 2, row 5  [nodes: 227  time: 24ms]
+Move 20: Yellow (AI   ) → column 2, row 6  [nodes: 172  time: 21ms]
+Move 21: Red    (AI   ) → column 6, row 2  [nodes: 115  time: 18ms]
+Move 22: Yellow (AI   ) → column 7, row 1  [nodes: 117  time: 17ms]
+Move 23: Red    (AI   ) → column 7, row 2  [nodes: 126  time: 22ms]
+Move 24: Yellow (AI   ) → column 7, row 3  [nodes: 117  time: 14ms]
+Move 25: Red    (AI   ) → column 3, row 2  [nodes: 111  time: 21ms]
+Move 26: Yellow (AI   ) → column 3, row 3  [nodes: 29  time: 5ms]
+Move 27: Red    (AI   ) → column 3, row 4  [nodes: 51  time: 4ms]
+Move 28: Yellow (AI   ) → column 3, row 5  [nodes: 109  time: 16ms]
+Move 29: Red    (AI   ) → column 3, row 6  [nodes: 72  time: 14ms]
+Move 30: Yellow (AI   ) → column 7, row 4  [nodes: 53  time: 4ms]
+Move 31: Red    (AI   ) → column 7, row 5  [nodes: 48  time: 8ms]
+Move 32: Yellow (AI   ) → column 7, row 6  [nodes: 26  time: 2ms]
+Move 33: Red    (AI   ) → column 1, row 1  [nodes: 15  time: 3ms]
+Move 34: Yellow (AI   ) → column 1, row 2  [nodes: 15  time: 2ms]
+Move 35: Red    (AI   ) → column 1, row 3  [nodes: 16  time: 3ms]
+Move 36: Yellow (AI   ) → column 1, row 4  [nodes: 15  time: 2ms]
+Move 37: Red    (AI   ) → column 1, row 5  [nodes: 11  time: 2ms]
+Move 38: Yellow (AI   ) → column 1, row 6  [nodes: 6  time: 0ms]
+Move 39: Red    (AI   ) → column 6, row 3  [nodes: 2  time: 0ms]
+Move 40: Yellow (AI   ) → column 6, row 4  [nodes: 1  time: 0ms]
+------------------------------------------------------------
+Result: Yellow wins!  (40 moves, 18.7s)
+AI stats: 8,989 total nodes  |  avg 224 nodes/move  |  avg 22ms/move
+
+============================================================
+Game 26  [2026-06-02 22:02:42]
+Mode: AI vs AI  |  Depth: 3  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 199  time: 15ms]
+Move  2: Yellow (AI   ) → column 2, row 1  [nodes: 459  time: 43ms]
+Move  3: Red    (AI   ) → column 5, row 1  [nodes: 410  time: 41ms]
+Move  4: Yellow (AI   ) → column 6, row 1  [nodes: 537  time: 43ms]
+Move  5: Red    (AI   ) → column 4, row 2  [nodes: 238  time: 14ms]
+Move  6: Yellow (AI   ) → column 5, row 2  [nodes: 427  time: 36ms]
+Move  7: Red    (AI   ) → column 4, row 3  [nodes: 138  time: 16ms]
+Move  8: Yellow (AI   ) → column 4, row 4  [nodes: 146  time: 22ms]
+Move  9: Red    (AI   ) → column 5, row 3  [nodes: 499  time: 30ms]
+Move 10: Yellow (AI   ) → column 5, row 4  [nodes: 664  time: 61ms]
+Move 11: Red    (AI   ) → column 2, row 2  [nodes: 597  time: 48ms]
+Move 12: Yellow (AI   ) → column 4, row 5  [nodes: 452  time: 49ms]
+Move 13: Red    (AI   ) → column 3, row 1  [nodes: 425  time: 34ms]
+Move 14: Yellow (AI   ) → column 2, row 3  [nodes: 534  time: 47ms]
+Move 15: Red    (AI   ) → column 2, row 4  [nodes: 585  time: 50ms]
+Move 16: Yellow (AI   ) → column 5, row 5  [nodes: 547  time: 44ms]
+Move 17: Red    (AI   ) → column 4, row 6  [nodes: 446  time: 46ms]
+Move 18: Yellow (AI   ) → column 5, row 6  [nodes: 232  time: 24ms]
+Move 19: Red    (AI   ) → column 2, row 5  [nodes: 227  time: 22ms]
+Move 20: Yellow (AI   ) → column 2, row 6  [nodes: 172  time: 21ms]
+Move 21: Red    (AI   ) → column 6, row 2  [nodes: 115  time: 16ms]
+Move 22: Yellow (AI   ) → column 7, row 1  [nodes: 117  time: 16ms]
+Move 23: Red    (AI   ) → column 7, row 2  [nodes: 126  time: 17ms]
+Move 24: Yellow (AI   ) → column 7, row 3  [nodes: 117  time: 16ms]
+Move 25: Red    (AI   ) → column 3, row 2  [nodes: 111  time: 17ms]
+Move 26: Yellow (AI   ) → column 3, row 3  [nodes: 29  time: 8ms]
+Move 27: Red    (AI   ) → column 3, row 4  [nodes: 51  time: 12ms]
+Move 28: Yellow (AI   ) → column 3, row 5  [nodes: 109  time: 18ms]
+Move 29: Red    (AI   ) → column 3, row 6  [nodes: 72  time: 7ms]
+Move 30: Yellow (AI   ) → column 7, row 4  [nodes: 53  time: 10ms]
+Move 31: Red    (AI   ) → column 7, row 5  [nodes: 48  time: 9ms]
+Move 32: Yellow (AI   ) → column 7, row 6  [nodes: 26  time: 4ms]
+Move 33: Red    (AI   ) → column 1, row 1  [nodes: 15  time: 3ms]
+Move 34: Yellow (AI   ) → column 1, row 2  [nodes: 15  time: 2ms]
+Move 35: Red    (AI   ) → column 1, row 3  [nodes: 16  time: 3ms]
+Move 36: Yellow (AI   ) → column 1, row 4  [nodes: 15  time: 2ms]
+Move 37: Red    (AI   ) → column 1, row 5  [nodes: 11  time: 1ms]
+Move 38: Yellow (AI   ) → column 1, row 6  [nodes: 6  time: 1ms]
+Move 39: Red    (AI   ) → column 6, row 3  [nodes: 2  time: 0ms]
+Move 40: Yellow (AI   ) → column 6, row 4  [nodes: 1  time: 0ms]
+------------------------------------------------------------
+Result: Yellow wins!  (40 moves, 18.7s)
+AI stats: 8,989 total nodes  |  avg 224 nodes/move  |  avg 21ms/move
+
+============================================================
+Game 27  [2026-06-02 22:03:05]
+Mode: Human vs AI  |  Depth: 4  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (Human) → column 4, row 1
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 1,366  time: 89ms]
+Move  3: Red    (Human) → column 4, row 3
+Move  4: Yellow (AI   ) → column 4, row 4  [nodes: 1,406  time: 93ms]
+Move  5: Red    (Human) → column 4, row 5
+Move  6: Yellow (AI   ) → column 3, row 1  [nodes: 2,247  time: 127ms]
+Move  7: Red    (Human) → column 4, row 6
+Move  8: Yellow (AI   ) → column 3, row 2  [nodes: 805  time: 55ms]
+Move  9: Red    (Human) → column 5, row 1
+Move 10: Yellow (AI   ) → column 5, row 2  [nodes: 765  time: 46ms]
+Move 11: Red    (Human) → column 5, row 3
+Move 12: Yellow (AI   ) → column 3, row 3  [nodes: 871  time: 66ms]
+Move 13: Red    (Human) → column 5, row 4
+Move 14: Yellow (AI   ) → column 3, row 4  [nodes: 231  time: 29ms]
+------------------------------------------------------------
+Result: Yellow wins!  (14 moves, 10.7s)
+AI stats: 7,691 total nodes  |  avg 1,098 nodes/move  |  avg 72ms/move
+
+============================================================
+Game 28  [2026-06-02 22:03:19]
+Mode: AI vs AI  |  Depth: 4  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 1,284  time: 69ms]
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 1,366  time: 68ms]
+Move  3: Red    (AI   ) → column 3, row 1  [nodes: 2,931  time: 130ms]
+Move  4: Yellow (AI   ) → column 5, row 1  [nodes: 2,109  time: 97ms]
+Move  5: Red    (AI   ) → column 4, row 3  [nodes: 3,139  time: 147ms]
+Move  6: Yellow (AI   ) → column 4, row 4  [nodes: 2,511  time: 137ms]
+Move  7: Red    (AI   ) → column 3, row 2  [nodes: 4,089  time: 197ms]
+Move  8: Yellow (AI   ) → column 3, row 3  [nodes: 2,035  time: 114ms]
+Move  9: Red    (AI   ) → column 2, row 1  [nodes: 4,333  time: 208ms]
+Move 10: Yellow (AI   ) → column 1, row 1  [nodes: 4,869  time: 222ms]
+Move 11: Red    (AI   ) → column 2, row 2  [nodes: 1,905  time: 101ms]
+Move 12: Yellow (AI   ) → column 3, row 4  [nodes: 1,530  time: 98ms]
+Move 13: Red    (AI   ) → column 4, row 5  [nodes: 1,261  time: 85ms]
+Move 14: Yellow (AI   ) → column 3, row 5  [nodes: 1,201  time: 73ms]
+Move 15: Red    (AI   ) → column 3, row 6  [nodes: 367  time: 33ms]
+Move 16: Yellow (AI   ) → column 1, row 2  [nodes: 841  time: 60ms]
+Move 17: Red    (AI   ) → column 4, row 6  [nodes: 484  time: 47ms]
+Move 18: Yellow (AI   ) → column 5, row 2  [nodes: 552  time: 48ms]
+Move 19: Red    (AI   ) → column 1, row 3  [nodes: 435  time: 43ms]
+Move 20: Yellow (AI   ) → column 1, row 4  [nodes: 485  time: 27ms]
+Move 21: Red    (AI   ) → column 1, row 5  [nodes: 579  time: 49ms]
+Move 22: Yellow (AI   ) → column 1, row 6  [nodes: 417  time: 36ms]
+Move 23: Red    (AI   ) → column 7, row 1  [nodes: 255  time: 28ms]
+Move 24: Yellow (AI   ) → column 7, row 2  [nodes: 245  time: 25ms]
+Move 25: Red    (AI   ) → column 7, row 3  [nodes: 221  time: 23ms]
+Move 26: Yellow (AI   ) → column 7, row 4  [nodes: 247  time: 23ms]
+Move 27: Red    (AI   ) → column 7, row 5  [nodes: 198  time: 18ms]
+Move 28: Yellow (AI   ) → column 7, row 6  [nodes: 198  time: 22ms]
+Move 29: Red    (AI   ) → column 5, row 3  [nodes: 68  time: 8ms]
+Move 30: Yellow (AI   ) → column 5, row 4  [nodes: 52  time: 9ms]
+Move 31: Red    (AI   ) → column 5, row 5  [nodes: 76  time: 12ms]
+Move 32: Yellow (AI   ) → column 5, row 6  [nodes: 27  time: 3ms]
+Move 33: Red    (AI   ) → column 2, row 3  [nodes: 14  time: 3ms]
+Move 34: Yellow (AI   ) → column 2, row 4  [nodes: 3  time: 0ms]
+------------------------------------------------------------
+Result: Yellow wins!  (34 moves, 17.3s)
+AI stats: 40,327 total nodes  |  avg 1,186 nodes/move  |  avg 66ms/move
+
+============================================================
+Game 29  [2026-06-02 22:03:41]
+Mode: AI vs AI  |  Depth: 5  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 2,140  time: 99ms]
+Move  2: Yellow (AI   ) → column 3, row 1  [nodes: 6,584  time: 239ms]
+Move  3: Red    (AI   ) → column 4, row 2  [nodes: 2,162  time: 114ms]
+Move  4: Yellow (AI   ) → column 4, row 3  [nodes: 2,235  time: 124ms]
+Move  5: Red    (AI   ) → column 4, row 4  [nodes: 3,219  time: 118ms]
+Move  6: Yellow (AI   ) → column 6, row 1  [nodes: 8,851  time: 379ms]
+Move  7: Red    (AI   ) → column 3, row 2  [nodes: 5,128  time: 232ms]
+Move  8: Yellow (AI   ) → column 3, row 3  [nodes: 7,467  time: 317ms]
+Move  9: Red    (AI   ) → column 3, row 4  [nodes: 5,789  time: 257ms]
+Move 10: Yellow (AI   ) → column 6, row 2  [nodes: 11,002  time: 475ms]
+Move 11: Red    (AI   ) → column 6, row 3  [nodes: 13,496  time: 580ms]
+Move 12: Yellow (AI   ) → column 6, row 4  [nodes: 9,097  time: 406ms]
+Move 13: Red    (AI   ) → column 2, row 1  [nodes: 3,042  time: 154ms]
+Move 14: Yellow (AI   ) → column 2, row 2  [nodes: 9,007  time: 404ms]
+Move 15: Red    (AI   ) → column 2, row 3  [nodes: 5,596  time: 262ms]
+Move 16: Yellow (AI   ) → column 2, row 4  [nodes: 7,863  time: 361ms]
+Move 17: Red    (AI   ) → column 4, row 5  [nodes: 1,632  time: 99ms]
+Move 18: Yellow (AI   ) → column 4, row 6  [nodes: 3,014  time: 153ms]
+Move 19: Red    (AI   ) → column 3, row 5  [nodes: 3,145  time: 151ms]
+Move 20: Yellow (AI   ) → column 3, row 6  [nodes: 1,357  time: 86ms]
+Move 21: Red    (AI   ) → column 2, row 5  [nodes: 2,206  time: 117ms]
+Move 22: Yellow (AI   ) → column 5, row 1  [nodes: 2,103  time: 102ms]
+Move 23: Red    (AI   ) → column 1, row 1  [nodes: 1,067  time: 69ms]
+Move 24: Yellow (AI   ) → column 1, row 2  [nodes: 1,330  time: 70ms]
+Move 25: Red    (AI   ) → column 1, row 3  [nodes: 808  time: 51ms]
+Move 26: Yellow (AI   ) → column 5, row 2  [nodes: 1,052  time: 55ms]
+Move 27: Red    (AI   ) → column 1, row 4  [nodes: 156  time: 10ms]
+------------------------------------------------------------
+Result: Red wins!  (27 moves, 17.4s)
+AI stats: 120,548 total nodes  |  avg 4,464 nodes/move  |  avg 203ms/move
+
+============================================================
+Game 30  [2026-06-02 22:04:04]
+Mode: AI vs AI  |  Depth: 5  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 2,140  time: 101ms]
+Move  2: Yellow (AI   ) → column 3, row 1  [nodes: 6,584  time: 284ms]
+Move  3: Red    (AI   ) → column 4, row 2  [nodes: 2,162  time: 115ms]
+Move  4: Yellow (AI   ) → column 4, row 3  [nodes: 2,235  time: 123ms]
+Move  5: Red    (AI   ) → column 4, row 4  [nodes: 3,219  time: 152ms]
+Move  6: Yellow (AI   ) → column 6, row 1  [nodes: 8,851  time: 383ms]
+Move  7: Red    (AI   ) → column 3, row 2  [nodes: 5,128  time: 233ms]
+Move  8: Yellow (AI   ) → column 3, row 3  [nodes: 7,467  time: 295ms]
+Move  9: Red    (AI   ) → column 3, row 4  [nodes: 5,789  time: 261ms]
+Move 10: Yellow (AI   ) → column 6, row 2  [nodes: 11,002  time: 498ms]
+Move 11: Red    (AI   ) → column 6, row 3  [nodes: 13,496  time: 578ms]
+Move 12: Yellow (AI   ) → column 6, row 4  [nodes: 9,097  time: 400ms]
+Move 13: Red    (AI   ) → column 2, row 1  [nodes: 3,042  time: 147ms]
+Move 14: Yellow (AI   ) → column 2, row 2  [nodes: 9,007  time: 404ms]
+Move 15: Red    (AI   ) → column 2, row 3  [nodes: 5,596  time: 264ms]
+Move 16: Yellow (AI   ) → column 2, row 4  [nodes: 7,863  time: 363ms]
+Move 17: Red    (AI   ) → column 4, row 5  [nodes: 1,632  time: 101ms]
+Move 18: Yellow (AI   ) → column 4, row 6  [nodes: 3,014  time: 154ms]
+Move 19: Red    (AI   ) → column 3, row 5  [nodes: 3,145  time: 166ms]
+Move 20: Yellow (AI   ) → column 3, row 6  [nodes: 1,357  time: 80ms]
+Move 21: Red    (AI   ) → column 2, row 5  [nodes: 2,206  time: 125ms]
+Move 22: Yellow (AI   ) → column 5, row 1  [nodes: 2,103  time: 115ms]
+Move 23: Red    (AI   ) → column 1, row 1  [nodes: 1,067  time: 66ms]
+Move 24: Yellow (AI   ) → column 1, row 2  [nodes: 1,330  time: 83ms]
+Move 25: Red    (AI   ) → column 1, row 3  [nodes: 808  time: 58ms]
+Move 26: Yellow (AI   ) → column 5, row 2  [nodes: 1,052  time: 57ms]
+Move 27: Red    (AI   ) → column 1, row 4  [nodes: 156  time: 13ms]
+------------------------------------------------------------
+Result: Red wins!  (27 moves, 17.6s)
+AI stats: 120,548 total nodes  |  avg 4,464 nodes/move  |  avg 208ms/move
+
+============================================================
+Game 31  [2026-06-02 22:06:39]
+Mode: AI vs AI  |  Depth: 7  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 14,702  time: 500ms]
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 37,785  time: 1491ms]
+Move  3: Red    (AI   ) → column 4, row 3  [nodes: 62,289  time: 2351ms]
+Move  4: Yellow (AI   ) → column 3, row 1  [nodes: 90,804  time: 3549ms]
+Move  5: Red    (AI   ) → column 4, row 4  [nodes: 47,247  time: 1881ms]
+Move  6: Yellow (AI   ) → column 4, row 5  [nodes: 39,054  time: 1588ms]
+Move  7: Red    (AI   ) → column 3, row 2  [nodes: 41,648  time: 1621ms]
+Move  8: Yellow (AI   ) → column 6, row 1  [nodes: 82,560  time: 3269ms]
+Move  9: Red    (AI   ) → column 3, row 3  [nodes: 24,471  time: 963ms]
+Move 10: Yellow (AI   ) → column 1, row 1  [nodes: 98,744  time: 3976ms]
+Move 11: Red    (AI   ) → column 3, row 4  [nodes: 19,903  time: 830ms]
+Move 12: Yellow (AI   ) → column 3, row 5  [nodes: 19,841  time: 843ms]
+Move 13: Red    (AI   ) → column 2, row 1  [nodes: 39,363  time: 1624ms]
+Move 14: Yellow (AI   ) → column 6, row 2  [nodes: 58,826  time: 2279ms]
+Move 15: Red    (AI   ) → column 2, row 2  [nodes: 52,670  time: 2129ms]
+Move 16: Yellow (AI   ) → column 2, row 3  [nodes: 64,824  time: 2436ms]
+Move 17: Red    (AI   ) → column 2, row 4  [nodes: 48,886  time: 1977ms]
+Move 18: Yellow (AI   ) → column 3, row 6  [nodes: 50,895  time: 1959ms]
+Move 19: Red    (AI   ) → column 6, row 3  [nodes: 12,749  time: 498ms]
+Move 20: Yellow (AI   ) → column 2, row 5  [nodes: 11,513  time: 421ms]
+Move 21: Red    (AI   ) → column 6, row 4  [nodes: 7,204  time: 269ms]
+Move 22: Yellow (AI   ) → column 4, row 6  [nodes: 3,966  time: 148ms]
+Move 23: Red    (AI   ) → column 5, row 1  [nodes: 1,042  time: 47ms]
+Move 24: Yellow (AI   ) → column 2, row 6  [nodes: 375  time: 27ms]
+Move 25: Red    (AI   ) → column 5, row 2  [nodes: 226  time: 14ms]
+Move 26: Yellow (AI   ) → column 5, row 3  [nodes: 34  time: 3ms]
+Move 27: Red    (AI   ) → column 5, row 4  [nodes: 27  time: 2ms]
+------------------------------------------------------------
+Result: Red wins!  (27 moves, 48.6s)
+AI stats: 931,648 total nodes  |  avg 34,505 nodes/move  |  avg 1359ms/move
+
+============================================================
+Game 32  [2026-06-02 22:07:35]
+Mode: AI vs AI  |  Depth: 7  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 14,702  time: 491ms]
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 37,785  time: 1510ms]
+Move  3: Red    (AI   ) → column 4, row 3  [nodes: 62,289  time: 2416ms]
+Move  4: Yellow (AI   ) → column 3, row 1  [nodes: 90,804  time: 3656ms]
+Move  5: Red    (AI   ) → column 4, row 4  [nodes: 47,247  time: 1927ms]
+Move  6: Yellow (AI   ) → column 4, row 5  [nodes: 39,054  time: 1606ms]
+Move  7: Red    (AI   ) → column 3, row 2  [nodes: 41,648  time: 1646ms]
+Move  8: Yellow (AI   ) → column 6, row 1  [nodes: 82,560  time: 3351ms]
+Move  9: Red    (AI   ) → column 3, row 3  [nodes: 24,471  time: 992ms]
+Move 10: Yellow (AI   ) → column 1, row 1  [nodes: 98,744  time: 4078ms]
+Move 11: Red    (AI   ) → column 3, row 4  [nodes: 19,903  time: 842ms]
+Move 12: Yellow (AI   ) → column 3, row 5  [nodes: 19,841  time: 867ms]
+Move 13: Red    (AI   ) → column 2, row 1  [nodes: 39,363  time: 1667ms]
+Move 14: Yellow (AI   ) → column 6, row 2  [nodes: 58,826  time: 2324ms]
+Move 15: Red    (AI   ) → column 2, row 2  [nodes: 52,670  time: 2186ms]
+Move 16: Yellow (AI   ) → column 2, row 3  [nodes: 64,824  time: 2461ms]
+Move 17: Red    (AI   ) → column 2, row 4  [nodes: 48,886  time: 2002ms]
+Move 18: Yellow (AI   ) → column 3, row 6  [nodes: 50,895  time: 1983ms]
+Move 19: Red    (AI   ) → column 6, row 3  [nodes: 12,749  time: 506ms]
+Move 20: Yellow (AI   ) → column 2, row 5  [nodes: 11,513  time: 430ms]
+Move 21: Red    (AI   ) → column 6, row 4  [nodes: 7,204  time: 276ms]
+Move 22: Yellow (AI   ) → column 4, row 6  [nodes: 3,966  time: 151ms]
+Move 23: Red    (AI   ) → column 5, row 1  [nodes: 1,042  time: 49ms]
+Move 24: Yellow (AI   ) → column 2, row 6  [nodes: 375  time: 22ms]
+Move 25: Red    (AI   ) → column 5, row 2  [nodes: 226  time: 17ms]
+Move 26: Yellow (AI   ) → column 5, row 3  [nodes: 34  time: 3ms]
+Move 27: Red    (AI   ) → column 5, row 4  [nodes: 27  time: 2ms]
+------------------------------------------------------------
+Result: Red wins!  (27 moves, 49.3s)
+AI stats: 931,648 total nodes  |  avg 34,505 nodes/move  |  avg 1387ms/move
+
+============================================================
+Game 33  [2026-06-02 22:10:51]
+Mode: AI vs AI  |  Depth: 5  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 2,140  time: 97ms]
+Move  2: Yellow (AI   ) → column 3, row 1  [nodes: 6,584  time: 283ms]
+Move  3: Red    (AI   ) → column 4, row 2  [nodes: 2,162  time: 116ms]
+Move  4: Yellow (AI   ) → column 4, row 3  [nodes: 2,235  time: 119ms]
+Move  5: Red    (AI   ) → column 4, row 4  [nodes: 3,219  time: 152ms]
+Move  6: Yellow (AI   ) → column 6, row 1  [nodes: 8,851  time: 372ms]
+Move  7: Red    (AI   ) → column 3, row 2  [nodes: 5,128  time: 236ms]
+Move  8: Yellow (AI   ) → column 3, row 3  [nodes: 7,467  time: 330ms]
+Move  9: Red    (AI   ) → column 3, row 4  [nodes: 5,789  time: 256ms]
+Move 10: Yellow (AI   ) → column 6, row 2  [nodes: 11,002  time: 476ms]
+Move 11: Red    (AI   ) → column 6, row 3  [nodes: 13,496  time: 566ms]
+Move 12: Yellow (AI   ) → column 6, row 4  [nodes: 9,097  time: 409ms]
+Move 13: Red    (AI   ) → column 2, row 1  [nodes: 3,042  time: 156ms]
+Move 14: Yellow (AI   ) → column 2, row 2  [nodes: 9,007  time: 405ms]
+Move 15: Red    (AI   ) → column 2, row 3  [nodes: 5,596  time: 264ms]
+Move 16: Yellow (AI   ) → column 2, row 4  [nodes: 7,863  time: 358ms]
+Move 17: Red    (AI   ) → column 4, row 5  [nodes: 1,632  time: 101ms]
+Move 18: Yellow (AI   ) → column 4, row 6  [nodes: 3,014  time: 156ms]
+Move 19: Red    (AI   ) → column 3, row 5  [nodes: 3,145  time: 162ms]
+Move 20: Yellow (AI   ) → column 3, row 6  [nodes: 1,357  time: 86ms]
+Move 21: Red    (AI   ) → column 2, row 5  [nodes: 2,206  time: 118ms]
+Move 22: Yellow (AI   ) → column 5, row 1  [nodes: 2,103  time: 118ms]
+Move 23: Red    (AI   ) → column 1, row 1  [nodes: 1,067  time: 74ms]
+Move 24: Yellow (AI   ) → column 1, row 2  [nodes: 1,330  time: 67ms]
+Move 25: Red    (AI   ) → column 1, row 3  [nodes: 808  time: 63ms]
+Move 26: Yellow (AI   ) → column 5, row 2  [nodes: 1,052  time: 54ms]
+Move 27: Red    (AI   ) → column 1, row 4  [nodes: 156  time: 14ms]
+------------------------------------------------------------
+Result: Red wins!  (27 moves, 17.6s)
+AI stats: 120,548 total nodes  |  avg 4,464 nodes/move  |  avg 207ms/move
+
+============================================================
+Game 34  [2026-06-02 22:17:47]
+Mode: AI vs AI  |  Depth: 7  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 14,702  time: 502ms]
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 37,785  time: 1505ms]
+Move  3: Red    (AI   ) → column 4, row 3  [nodes: 62,289  time: 2372ms]
+Move  4: Yellow (AI   ) → column 3, row 1  [nodes: 90,804  time: 3553ms]
+Move  5: Red    (AI   ) → column 4, row 4  [nodes: 47,247  time: 1888ms]
+Move  6: Yellow (AI   ) → column 4, row 5  [nodes: 39,054  time: 1554ms]
+Move  7: Red    (AI   ) → column 3, row 2  [nodes: 41,648  time: 1600ms]
+Move  8: Yellow (AI   ) → column 6, row 1  [nodes: 82,560  time: 3228ms]
+Move  9: Red    (AI   ) → column 3, row 3  [nodes: 24,471  time: 957ms]
+Move 10: Yellow (AI   ) → column 1, row 1  [nodes: 98,744  time: 3951ms]
+Move 11: Red    (AI   ) → column 3, row 4  [nodes: 19,903  time: 813ms]
+Move 12: Yellow (AI   ) → column 3, row 5  [nodes: 19,841  time: 834ms]
+Move 13: Red    (AI   ) → column 2, row 1  [nodes: 39,363  time: 1620ms]
+Move 14: Yellow (AI   ) → column 6, row 2  [nodes: 58,826  time: 2247ms]
+Move 15: Red    (AI   ) → column 2, row 2  [nodes: 52,670  time: 2124ms]
+Move 16: Yellow (AI   ) → column 2, row 3  [nodes: 64,824  time: 2416ms]
+Move 17: Red    (AI   ) → column 2, row 4  [nodes: 48,886  time: 1979ms]
+Move 18: Yellow (AI   ) → column 3, row 6  [nodes: 50,895  time: 1958ms]
+Move 19: Red    (AI   ) → column 6, row 3  [nodes: 12,749  time: 500ms]
+Move 20: Yellow (AI   ) → column 2, row 5  [nodes: 11,513  time: 423ms]
+Move 21: Red    (AI   ) → column 6, row 4  [nodes: 7,204  time: 277ms]
+Move 22: Yellow (AI   ) → column 4, row 6  [nodes: 3,966  time: 151ms]
+Move 23: Red    (AI   ) → column 5, row 1  [nodes: 1,042  time: 50ms]
+Move 24: Yellow (AI   ) → column 2, row 6  [nodes: 375  time: 23ms]
+Move 25: Red    (AI   ) → column 5, row 2  [nodes: 226  time: 16ms]
+Move 26: Yellow (AI   ) → column 5, row 3  [nodes: 34  time: 2ms]
+Move 27: Red    (AI   ) → column 5, row 4  [nodes: 27  time: 1ms]
+------------------------------------------------------------
+Result: Red wins!  (27 moves, 48.5s)
+AI stats: 931,648 total nodes  |  avg 34,505 nodes/move  |  avg 1353ms/move
+
+============================================================
+Game 35  [2026-06-02 22:18:50]
+Mode: AI vs AI  |  Depth: 2  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 81  time: 4ms]
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 100  time: 18ms]
+Move  3: Red    (AI   ) → column 3, row 1  [nodes: 160  time: 23ms]
+Move  4: Yellow (AI   ) → column 5, row 1  [nodes: 154  time: 21ms]
+Move  5: Red    (AI   ) → column 3, row 2  [nodes: 204  time: 29ms]
+Move  6: Yellow (AI   ) → column 3, row 3  [nodes: 115  time: 20ms]
+Move  7: Red    (AI   ) → column 2, row 1  [nodes: 216  time: 30ms]
+Move  8: Yellow (AI   ) → column 1, row 1  [nodes: 194  time: 27ms]
+Move  9: Red    (AI   ) → column 4, row 3  [nodes: 95  time: 17ms]
+Move 10: Yellow (AI   ) → column 1, row 2  [nodes: 117  time: 19ms]
+Move 11: Red    (AI   ) → column 4, row 4  [nodes: 97  time: 19ms]
+Move 12: Yellow (AI   ) → column 4, row 5  [nodes: 134  time: 22ms]
+Move 13: Red    (AI   ) → column 3, row 4  [nodes: 139  time: 22ms]
+Move 14: Yellow (AI   ) → column 5, row 2  [nodes: 232  time: 16ms]
+Move 15: Red    (AI   ) → column 1, row 3  [nodes: 241  time: 33ms]
+Move 16: Yellow (AI   ) → column 1, row 4  [nodes: 191  time: 28ms]
+Move 17: Red    (AI   ) → column 3, row 5  [nodes: 110  time: 20ms]
+Move 18: Yellow (AI   ) → column 3, row 6  [nodes: 132  time: 23ms]
+Move 19: Red    (AI   ) → column 4, row 6  [nodes: 78  time: 16ms]
+Move 20: Yellow (AI   ) → column 1, row 5  [nodes: 54  time: 10ms]
+Move 21: Red    (AI   ) → column 1, row 6  [nodes: 95  time: 16ms]
+Move 22: Yellow (AI   ) → column 7, row 1  [nodes: 38  time: 9ms]
+Move 23: Red    (AI   ) → column 7, row 2  [nodes: 65  time: 14ms]
+Move 24: Yellow (AI   ) → column 7, row 3  [nodes: 38  time: 8ms]
+Move 25: Red    (AI   ) → column 2, row 2  [nodes: 65  time: 14ms]
+Move 26: Yellow (AI   ) → column 7, row 4  [nodes: 39  time: 9ms]
+Move 27: Red    (AI   ) → column 7, row 5  [nodes: 53  time: 8ms]
+Move 28: Yellow (AI   ) → column 7, row 6  [nodes: 37  time: 8ms]
+Move 29: Red    (AI   ) → column 6, row 1  [nodes: 27  time: 5ms]
+Move 30: Yellow (AI   ) → column 6, row 2  [nodes: 23  time: 4ms]
+Move 31: Red    (AI   ) → column 6, row 3  [nodes: 27  time: 4ms]
+Move 32: Yellow (AI   ) → column 6, row 4  [nodes: 23  time: 4ms]
+Move 33: Red    (AI   ) → column 6, row 5  [nodes: 26  time: 7ms]
+Move 34: Yellow (AI   ) → column 6, row 6  [nodes: 19  time: 3ms]
+Move 35: Red    (AI   ) → column 5, row 3  [nodes: 11  time: 2ms]
+Move 36: Yellow (AI   ) → column 5, row 4  [nodes: 9  time: 1ms]
+Move 37: Red    (AI   ) → column 5, row 5  [nodes: 11  time: 3ms]
+Move 38: Yellow (AI   ) → column 5, row 6  [nodes: 6  time: 0ms]
+Move 39: Red    (AI   ) → column 2, row 3  [nodes: 2  time: 0ms]
+Move 40: Yellow (AI   ) → column 2, row 4  [nodes: 1  time: 0ms]
+------------------------------------------------------------
+Result: Yellow wins!  (40 moves, 18.2s)
+AI stats: 3,459 total nodes  |  avg 86 nodes/move  |  avg 13ms/move
+
+============================================================
+Game 36  [2026-06-02 22:19:17]
+Mode: AI vs AI  |  Depth: 5  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 2,140  time: 94ms]
+Move  2: Yellow (AI   ) → column 3, row 1  [nodes: 6,584  time: 283ms]
+Move  3: Red    (AI   ) → column 4, row 2  [nodes: 2,162  time: 113ms]
+Move  4: Yellow (AI   ) → column 4, row 3  [nodes: 2,235  time: 122ms]
+Move  5: Red    (AI   ) → column 4, row 4  [nodes: 3,219  time: 152ms]
+Move  6: Yellow (AI   ) → column 6, row 1  [nodes: 8,851  time: 385ms]
+Move  7: Red    (AI   ) → column 3, row 2  [nodes: 5,128  time: 232ms]
+Move  8: Yellow (AI   ) → column 3, row 3  [nodes: 7,467  time: 331ms]
+Move  9: Red    (AI   ) → column 3, row 4  [nodes: 5,789  time: 264ms]
+Move 10: Yellow (AI   ) → column 6, row 2  [nodes: 11,002  time: 482ms]
+Move 11: Red    (AI   ) → column 6, row 3  [nodes: 13,496  time: 591ms]
+Move 12: Yellow (AI   ) → column 6, row 4  [nodes: 9,097  time: 415ms]
+Move 13: Red    (AI   ) → column 2, row 1  [nodes: 3,042  time: 160ms]
+Move 14: Yellow (AI   ) → column 2, row 2  [nodes: 9,007  time: 416ms]
+Move 15: Red    (AI   ) → column 2, row 3  [nodes: 5,596  time: 270ms]
+Move 16: Yellow (AI   ) → column 2, row 4  [nodes: 7,863  time: 367ms]
+Move 17: Red    (AI   ) → column 4, row 5  [nodes: 1,632  time: 96ms]
+Move 18: Yellow (AI   ) → column 4, row 6  [nodes: 3,014  time: 154ms]
+Move 19: Red    (AI   ) → column 3, row 5  [nodes: 3,145  time: 161ms]
+Move 20: Yellow (AI   ) → column 3, row 6  [nodes: 1,357  time: 80ms]
+Move 21: Red    (AI   ) → column 2, row 5  [nodes: 2,206  time: 117ms]
+Move 22: Yellow (AI   ) → column 5, row 1  [nodes: 2,103  time: 103ms]
+Move 23: Red    (AI   ) → column 1, row 1  [nodes: 1,067  time: 68ms]
+Move 24: Yellow (AI   ) → column 1, row 2  [nodes: 1,330  time: 72ms]
+Move 25: Red    (AI   ) → column 1, row 3  [nodes: 808  time: 57ms]
+Move 26: Yellow (AI   ) → column 5, row 2  [nodes: 1,052  time: 62ms]
+Move 27: Red    (AI   ) → column 1, row 4  [nodes: 156  time: 16ms]
+------------------------------------------------------------
+Result: Red wins!  (27 moves, 17.6s)
+AI stats: 120,548 total nodes  |  avg 4,464 nodes/move  |  avg 209ms/move
+
+============================================================
+Game 37  [2026-06-02 22:19:48]
+Mode: AI vs AI  |  Depth: 6  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 9,962  time: 392ms]
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 7,345  time: 294ms]
+Move  3: Red    (AI   ) → column 4, row 3  [nodes: 28,554  time: 1133ms]
+Move  4: Yellow (AI   ) → column 4, row 4  [nodes: 11,410  time: 476ms]
+Move  5: Red    (AI   ) → column 3, row 1  [nodes: 43,157  time: 1754ms]
+Move  6: Yellow (AI   ) → column 5, row 1  [nodes: 39,032  time: 1606ms]
+Move  7: Red    (AI   ) → column 5, row 2  [nodes: 71,153  time: 2877ms]
+Move  8: Yellow (AI   ) → column 5, row 3  [nodes: 37,586  time: 1586ms]
+Move  9: Red    (AI   ) → column 3, row 2  [nodes: 43,978  time: 1762ms]
+Move 10: Yellow (AI   ) → column 2, row 1  [nodes: 31,192  time: 1303ms]
+Move 11: Red    (AI   ) → column 6, row 1  [nodes: 31,468  time: 1292ms]
+Move 12: Yellow (AI   ) → column 6, row 2  [nodes: 62,305  time: 2500ms]
+Move 13: Red    (AI   ) → column 7, row 1  [nodes: 84,408  time: 3194ms]
+Move 14: Yellow (AI   ) → column 5, row 4  [nodes: 15,521  time: 637ms]
+Move 15: Red    (AI   ) → column 5, row 5  [nodes: 18,038  time: 739ms]
+Move 16: Yellow (AI   ) → column 2, row 2  [nodes: 18,207  time: 733ms]
+Move 17: Red    (AI   ) → column 1, row 1  [nodes: 17,565  time: 719ms]
+Move 18: Yellow (AI   ) → column 6, row 3  [nodes: 15,942  time: 648ms]
+Move 19: Red    (AI   ) → column 6, row 4  [nodes: 15,589  time: 635ms]
+Move 20: Yellow (AI   ) → column 4, row 5  [nodes: 15,067  time: 613ms]
+Move 21: Red    (AI   ) → column 7, row 2  [nodes: 13,894  time: 492ms]
+Move 22: Yellow (AI   ) → column 4, row 6  [nodes: 9,679  time: 375ms]
+Move 23: Red    (AI   ) → column 5, row 6  [nodes: 4,561  time: 190ms]
+Move 24: Yellow (AI   ) → column 7, row 3  [nodes: 3,223  time: 146ms]
+Move 25: Red    (AI   ) → column 1, row 2  [nodes: 2,297  time: 110ms]
+Move 26: Yellow (AI   ) → column 1, row 3  [nodes: 2,791  time: 129ms]
+Move 27: Red    (AI   ) → column 1, row 4  [nodes: 2,103  time: 99ms]
+Move 28: Yellow (AI   ) → column 2, row 3  [nodes: 867  time: 59ms]
+Move 29: Red    (AI   ) → column 2, row 4  [nodes: 1,052  time: 57ms]
+Move 30: Yellow (AI   ) → column 2, row 5  [nodes: 1,840  time: 98ms]
+Move 31: Red    (AI   ) → column 2, row 6  [nodes: 1,186  time: 64ms]
+Move 32: Yellow (AI   ) → column 1, row 5  [nodes: 733  time: 48ms]
+Move 33: Red    (AI   ) → column 6, row 5  [nodes: 408  time: 31ms]
+Move 34: Yellow (AI   ) → column 6, row 6  [nodes: 219  time: 19ms]
+Move 35: Red    (AI   ) → column 1, row 6  [nodes: 86  time: 11ms]
+Move 36: Yellow (AI   ) → column 7, row 4  [nodes: 32  time: 3ms]
+Move 37: Red    (AI   ) → column 7, row 5  [nodes: 23  time: 3ms]
+Move 38: Yellow (AI   ) → column 7, row 6  [nodes: 11  time: 1ms]
+Move 39: Red    (AI   ) → column 3, row 3  [nodes: 4  time: 0ms]
+Move 40: Yellow (AI   ) → column 3, row 4  [nodes: 3  time: 0ms]
+Move 41: Red    (AI   ) → column 3, row 5  [nodes: 2  time: 0ms]
+Move 42: Yellow (AI   ) → column 3, row 6  [nodes: 1  time: 0ms]
+------------------------------------------------------------
+Result: Yellow wins!  (42 moves, 45.6s)
+AI stats: 662,494 total nodes  |  avg 15,773 nodes/move  |  avg 638ms/move
+
+============================================================
+Game 38  [2026-06-02 22:21:10]
+Mode: AI vs AI  |  Depth: 7  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 14,702  time: 490ms]
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 37,785  time: 1503ms]
+Move  3: Red    (AI   ) → column 4, row 3  [nodes: 62,289  time: 2342ms]
+Move  4: Yellow (AI   ) → column 3, row 1  [nodes: 90,804  time: 3546ms]
+Move  5: Red    (AI   ) → column 4, row 4  [nodes: 47,247  time: 1879ms]
+Move  6: Yellow (AI   ) → column 4, row 5  [nodes: 39,054  time: 1563ms]
+Move  7: Red    (AI   ) → column 3, row 2  [nodes: 41,648  time: 1598ms]
+Move  8: Yellow (AI   ) → column 6, row 1  [nodes: 82,560  time: 3293ms]
+Move  9: Red    (AI   ) → column 3, row 3  [nodes: 24,471  time: 994ms]
+Move 10: Yellow (AI   ) → column 1, row 1  [nodes: 98,744  time: 4051ms]
+Move 11: Red    (AI   ) → column 3, row 4  [nodes: 19,903  time: 813ms]
+Move 12: Yellow (AI   ) → column 3, row 5  [nodes: 19,841  time: 850ms]
+Move 13: Red    (AI   ) → column 2, row 1  [nodes: 39,363  time: 1647ms]
+Move 14: Yellow (AI   ) → column 6, row 2  [nodes: 58,826  time: 2308ms]
+Move 15: Red    (AI   ) → column 2, row 2  [nodes: 52,670  time: 2167ms]
+Move 16: Yellow (AI   ) → column 2, row 3  [nodes: 64,824  time: 2457ms]
+Move 17: Red    (AI   ) → column 2, row 4  [nodes: 48,886  time: 2012ms]
+Move 18: Yellow (AI   ) → column 3, row 6  [nodes: 50,895  time: 1988ms]
+Move 19: Red    (AI   ) → column 6, row 3  [nodes: 12,749  time: 501ms]
+Move 20: Yellow (AI   ) → column 2, row 5  [nodes: 11,513  time: 451ms]
+Move 21: Red    (AI   ) → column 6, row 4  [nodes: 7,204  time: 272ms]
+Move 22: Yellow (AI   ) → column 4, row 6  [nodes: 3,966  time: 156ms]
+Move 23: Red    (AI   ) → column 5, row 1  [nodes: 1,042  time: 52ms]
+Move 24: Yellow (AI   ) → column 2, row 6  [nodes: 375  time: 28ms]
+Move 25: Red    (AI   ) → column 5, row 2  [nodes: 226  time: 17ms]
+Move 26: Yellow (AI   ) → column 5, row 3  [nodes: 34  time: 4ms]
+Move 27: Red    (AI   ) → column 5, row 4  [nodes: 27  time: 2ms]
+------------------------------------------------------------
+Result: Red wins!  (27 moves, 48.9s)
+AI stats: 931,648 total nodes  |  avg 34,505 nodes/move  |  avg 1369ms/move
+
+============================================================
+Game 39  [2026-06-02 22:22:09]
+Mode: AI vs AI  |  Depth: 7  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 14,702  time: 495ms]
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 37,785  time: 1492ms]
+Move  3: Red    (AI   ) → column 4, row 3  [nodes: 62,289  time: 2376ms]
+Move  4: Yellow (AI   ) → column 3, row 1  [nodes: 90,804  time: 3624ms]
+Move  5: Red    (AI   ) → column 4, row 4  [nodes: 47,247  time: 1917ms]
+Move  6: Yellow (AI   ) → column 4, row 5  [nodes: 39,054  time: 1591ms]
+Move  7: Red    (AI   ) → column 3, row 2  [nodes: 41,648  time: 1632ms]
+Move  8: Yellow (AI   ) → column 6, row 1  [nodes: 82,560  time: 3314ms]
+Move  9: Red    (AI   ) → column 3, row 3  [nodes: 24,471  time: 964ms]
+Move 10: Yellow (AI   ) → column 1, row 1  [nodes: 98,744  time: 4057ms]
+Move 11: Red    (AI   ) → column 3, row 4  [nodes: 19,903  time: 839ms]
+Move 12: Yellow (AI   ) → column 3, row 5  [nodes: 19,841  time: 857ms]
+Move 13: Red    (AI   ) → column 2, row 1  [nodes: 39,363  time: 1663ms]
+Move 14: Yellow (AI   ) → column 6, row 2  [nodes: 58,826  time: 2323ms]
+Move 15: Red    (AI   ) → column 2, row 2  [nodes: 52,670  time: 2174ms]
+Move 16: Yellow (AI   ) → column 2, row 3  [nodes: 64,824  time: 2474ms]
+Move 17: Red    (AI   ) → column 2, row 4  [nodes: 48,886  time: 2009ms]
+Move 18: Yellow (AI   ) → column 3, row 6  [nodes: 50,895  time: 1982ms]
+Move 19: Red    (AI   ) → column 6, row 3  [nodes: 12,749  time: 496ms]
+Move 20: Yellow (AI   ) → column 2, row 5  [nodes: 11,513  time: 434ms]
+Move 21: Red    (AI   ) → column 6, row 4  [nodes: 7,204  time: 279ms]
+Move 22: Yellow (AI   ) → column 4, row 6  [nodes: 3,966  time: 149ms]
+Move 23: Red    (AI   ) → column 5, row 1  [nodes: 1,042  time: 53ms]
+Move 24: Yellow (AI   ) → column 2, row 6  [nodes: 375  time: 24ms]
+Move 25: Red    (AI   ) → column 5, row 2  [nodes: 226  time: 14ms]
+Move 26: Yellow (AI   ) → column 5, row 3  [nodes: 34  time: 2ms]
+Move 27: Red    (AI   ) → column 5, row 4  [nodes: 27  time: 3ms]
+------------------------------------------------------------
+Result: Red wins!  (27 moves, 49.1s)
+AI stats: 931,648 total nodes  |  avg 34,505 nodes/move  |  avg 1379ms/move
+
+============================================================
+Game 40  [2026-06-02 22:23:11]
+Mode: AI vs AI  |  Depth: 0  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 7  time: 0ms]
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 7  time: 3ms]
+Move  3: Red    (AI   ) → column 3, row 1  [nodes: 7  time: 2ms]
+Move  4: Yellow (AI   ) → column 3, row 2  [nodes: 7  time: 1ms]
+Move  5: Red    (AI   ) → column 5, row 1  [nodes: 7  time: 2ms]
+Move  6: Yellow (AI   ) → column 2, row 1  [nodes: 7  time: 0ms]
+Move  7: Red    (AI   ) → column 6, row 1  [nodes: 7  time: 2ms]
+------------------------------------------------------------
+Result: Red wins!  (7 moves, 2.7s)
+AI stats: 49 total nodes  |  avg 7 nodes/move  |  avg 1ms/move
+
+============================================================
+Game 41  [2026-06-02 22:23:20]
+Mode: AI vs AI  |  Depth: 1  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 20  time: 1ms]
+Move  2: Yellow (AI   ) → column 3, row 1  [nodes: 26  time: 2ms]
+Move  3: Red    (AI   ) → column 4, row 2  [nodes: 20  time: 2ms]
+Move  4: Yellow (AI   ) → column 4, row 3  [nodes: 20  time: 4ms]
+Move  5: Red    (AI   ) → column 3, row 2  [nodes: 26  time: 7ms]
+Move  6: Yellow (AI   ) → column 3, row 3  [nodes: 26  time: 7ms]
+Move  7: Red    (AI   ) → column 5, row 1  [nodes: 26  time: 8ms]
+Move  8: Yellow (AI   ) → column 7, row 1  [nodes: 42  time: 12ms]
+Move  9: Red    (AI   ) → column 5, row 2  [nodes: 26  time: 8ms]
+Move 10: Yellow (AI   ) → column 5, row 3  [nodes: 32  time: 9ms]
+Move 11: Red    (AI   ) → column 4, row 4  [nodes: 23  time: 2ms]
+Move 12: Yellow (AI   ) → column 3, row 4  [nodes: 35  time: 9ms]
+Move 13: Red    (AI   ) → column 3, row 5  [nodes: 29  time: 9ms]
+Move 14: Yellow (AI   ) → column 4, row 5  [nodes: 31  time: 9ms]
+Move 15: Red    (AI   ) → column 7, row 2  [nodes: 40  time: 11ms]
+Move 16: Yellow (AI   ) → column 7, row 3  [nodes: 43  time: 13ms]
+Move 17: Red    (AI   ) → column 7, row 4  [nodes: 41  time: 11ms]
+Move 18: Yellow (AI   ) → column 5, row 4  [nodes: 39  time: 9ms]
+Move 19: Red    (AI   ) → column 5, row 5  [nodes: 34  time: 8ms]
+Move 20: Yellow (AI   ) → column 3, row 6  [nodes: 38  time: 10ms]
+Move 21: Red    (AI   ) → column 5, row 6  [nodes: 25  time: 5ms]
+Move 22: Yellow (AI   ) → column 4, row 6  [nodes: 18  time: 3ms]
+Move 23: Red    (AI   ) → column 7, row 5  [nodes: 18  time: 4ms]
+Move 24: Yellow (AI   ) → column 7, row 6  [nodes: 17  time: 3ms]
+Move 25: Red    (AI   ) → column 1, row 1  [nodes: 11  time: 2ms]
+Move 26: Yellow (AI   ) → column 1, row 2  [nodes: 11  time: 4ms]
+Move 27: Red    (AI   ) → column 1, row 3  [nodes: 11  time: 4ms]
+Move 28: Yellow (AI   ) → column 1, row 4  [nodes: 11  time: 4ms]
+Move 29: Red    (AI   ) → column 1, row 5  [nodes: 11  time: 3ms]
+Move 30: Yellow (AI   ) → column 1, row 6  [nodes: 10  time: 1ms]
+Move 31: Red    (AI   ) → column 2, row 1  [nodes: 6  time: 1ms]
+Move 32: Yellow (AI   ) → column 2, row 2  [nodes: 5  time: 0ms]
+Move 33: Red    (AI   ) → column 2, row 3  [nodes: 5  time: 0ms]
+Move 34: Yellow (AI   ) → column 2, row 4  [nodes: 5  time: 1ms]
+Move 35: Red    (AI   ) → column 2, row 5  [nodes: 5  time: 1ms]
+Move 36: Yellow (AI   ) → column 2, row 6  [nodes: 3  time: 0ms]
+------------------------------------------------------------
+Result: Yellow wins!  (36 moves, 16.0s)
+AI stats: 789 total nodes  |  avg 21 nodes/move  |  avg 5ms/move
+
+============================================================
+Game 42  [2026-06-02 22:23:52]
+Mode: AI vs AI  |  Depth: 4  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 1,284  time: 67ms]
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 1,366  time: 90ms]
+Move  3: Red    (AI   ) → column 3, row 1  [nodes: 2,931  time: 144ms]
+Move  4: Yellow (AI   ) → column 5, row 1  [nodes: 2,109  time: 120ms]
+Move  5: Red    (AI   ) → column 4, row 3  [nodes: 3,139  time: 152ms]
+Move  6: Yellow (AI   ) → column 4, row 4  [nodes: 2,511  time: 132ms]
+Move  7: Red    (AI   ) → column 3, row 2  [nodes: 4,089  time: 202ms]
+Move  8: Yellow (AI   ) → column 3, row 3  [nodes: 2,035  time: 112ms]
+Move  9: Red    (AI   ) → column 2, row 1  [nodes: 4,333  time: 204ms]
+Move 10: Yellow (AI   ) → column 1, row 1  [nodes: 4,869  time: 228ms]
+Move 11: Red    (AI   ) → column 2, row 2  [nodes: 1,905  time: 104ms]
+Move 12: Yellow (AI   ) → column 3, row 4  [nodes: 1,530  time: 87ms]
+Move 13: Red    (AI   ) → column 4, row 5  [nodes: 1,261  time: 83ms]
+Move 14: Yellow (AI   ) → column 3, row 5  [nodes: 1,201  time: 79ms]
+Move 15: Red    (AI   ) → column 3, row 6  [nodes: 367  time: 35ms]
+Move 16: Yellow (AI   ) → column 1, row 2  [nodes: 841  time: 66ms]
+Move 17: Red    (AI   ) → column 4, row 6  [nodes: 484  time: 46ms]
+Move 18: Yellow (AI   ) → column 5, row 2  [nodes: 552  time: 42ms]
+Move 19: Red    (AI   ) → column 1, row 3  [nodes: 435  time: 38ms]
+Move 20: Yellow (AI   ) → column 1, row 4  [nodes: 485  time: 45ms]
+Move 21: Red    (AI   ) → column 1, row 5  [nodes: 579  time: 36ms]
+Move 22: Yellow (AI   ) → column 1, row 6  [nodes: 417  time: 42ms]
+Move 23: Red    (AI   ) → column 7, row 1  [nodes: 255  time: 23ms]
+Move 24: Yellow (AI   ) → column 7, row 2  [nodes: 245  time: 22ms]
+Move 25: Red    (AI   ) → column 7, row 3  [nodes: 221  time: 23ms]
+Move 26: Yellow (AI   ) → column 7, row 4  [nodes: 247  time: 25ms]
+Move 27: Red    (AI   ) → column 7, row 5  [nodes: 198  time: 23ms]
+Move 28: Yellow (AI   ) → column 7, row 6  [nodes: 198  time: 22ms]
+Move 29: Red    (AI   ) → column 5, row 3  [nodes: 68  time: 11ms]
+Move 30: Yellow (AI   ) → column 5, row 4  [nodes: 52  time: 8ms]
+Move 31: Red    (AI   ) → column 5, row 5  [nodes: 76  time: 9ms]
+Move 32: Yellow (AI   ) → column 5, row 6  [nodes: 27  time: 1ms]
+Move 33: Red    (AI   ) → column 2, row 3  [nodes: 14  time: 3ms]
+Move 34: Yellow (AI   ) → column 2, row 4  [nodes: 3  time: 0ms]
+------------------------------------------------------------
+Result: Yellow wins!  (34 moves, 17.5s)
+AI stats: 40,327 total nodes  |  avg 1,186 nodes/move  |  avg 68ms/move
+
+============================================================
+Game 43  [2026-06-02 22:24:28]
+Mode: AI vs AI  |  Depth: 5  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 2,140  time: 100ms]
+Move  2: Yellow (AI   ) → column 3, row 1  [nodes: 6,584  time: 263ms]
+Move  3: Red    (AI   ) → column 4, row 2  [nodes: 2,162  time: 116ms]
+Move  4: Yellow (AI   ) → column 4, row 3  [nodes: 2,235  time: 124ms]
+Move  5: Red    (AI   ) → column 4, row 4  [nodes: 3,219  time: 151ms]
+Move  6: Yellow (AI   ) → column 6, row 1  [nodes: 8,851  time: 391ms]
+Move  7: Red    (AI   ) → column 3, row 2  [nodes: 5,128  time: 232ms]
+Move  8: Yellow (AI   ) → column 3, row 3  [nodes: 7,467  time: 339ms]
+Move  9: Red    (AI   ) → column 3, row 4  [nodes: 5,789  time: 272ms]
+Move 10: Yellow (AI   ) → column 6, row 2  [nodes: 11,002  time: 485ms]
+Move 11: Red    (AI   ) → column 6, row 3  [nodes: 13,496  time: 603ms]
+Move 12: Yellow (AI   ) → column 6, row 4  [nodes: 9,097  time: 415ms]
+Move 13: Red    (AI   ) → column 2, row 1  [nodes: 3,042  time: 151ms]
+Move 14: Yellow (AI   ) → column 2, row 2  [nodes: 9,007  time: 410ms]
+Move 15: Red    (AI   ) → column 2, row 3  [nodes: 5,596  time: 265ms]
+Move 16: Yellow (AI   ) → column 2, row 4  [nodes: 7,863  time: 357ms]
+Move 17: Red    (AI   ) → column 4, row 5  [nodes: 1,632  time: 96ms]
+Move 18: Yellow (AI   ) → column 4, row 6  [nodes: 3,014  time: 151ms]
+Move 19: Red    (AI   ) → column 3, row 5  [nodes: 3,145  time: 160ms]
+Move 20: Yellow (AI   ) → column 3, row 6  [nodes: 1,357  time: 84ms]
+Move 21: Red    (AI   ) → column 2, row 5  [nodes: 2,206  time: 124ms]
+Move 22: Yellow (AI   ) → column 5, row 1  [nodes: 2,103  time: 114ms]
+Move 23: Red    (AI   ) → column 1, row 1  [nodes: 1,067  time: 62ms]
+Move 24: Yellow (AI   ) → column 1, row 2  [nodes: 1,330  time: 74ms]
+Move 25: Red    (AI   ) → column 1, row 3  [nodes: 808  time: 60ms]
+Move 26: Yellow (AI   ) → column 5, row 2  [nodes: 1,052  time: 63ms]
+Move 27: Red    (AI   ) → column 1, row 4  [nodes: 156  time: 16ms]
+------------------------------------------------------------
+Result: Red wins!  (27 moves, 17.5s)
+AI stats: 120,548 total nodes  |  avg 4,464 nodes/move  |  avg 210ms/move
+
+============================================================
+Game 44  [2026-06-02 22:25:37]
+Mode: AI vs AI  |  Depth: 7  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 14,702  time: 495ms]
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 37,785  time: 1495ms]
+Move  3: Red    (AI   ) → column 4, row 3  [nodes: 62,289  time: 2340ms]
+Move  4: Yellow (AI   ) → column 3, row 1  [nodes: 90,804  time: 3529ms]
+Move  5: Red    (AI   ) → column 4, row 4  [nodes: 47,247  time: 1866ms]
+Move  6: Yellow (AI   ) → column 4, row 5  [nodes: 39,054  time: 1574ms]
+Move  7: Red    (AI   ) → column 3, row 2  [nodes: 41,648  time: 1602ms]
+Move  8: Yellow (AI   ) → column 6, row 1  [nodes: 82,560  time: 3268ms]
+Move  9: Red    (AI   ) → column 3, row 3  [nodes: 24,471  time: 958ms]
+Move 10: Yellow (AI   ) → column 1, row 1  [nodes: 98,744  time: 4027ms]
+Move 11: Red    (AI   ) → column 3, row 4  [nodes: 19,903  time: 828ms]
+Move 12: Yellow (AI   ) → column 3, row 5  [nodes: 19,841  time: 849ms]
+Move 13: Red    (AI   ) → column 2, row 1  [nodes: 39,363  time: 1632ms]
+Move 14: Yellow (AI   ) → column 6, row 2  [nodes: 58,826  time: 2298ms]
+Move 15: Red    (AI   ) → column 2, row 2  [nodes: 52,670  time: 2134ms]
+Move 16: Yellow (AI   ) → column 2, row 3  [nodes: 64,824  time: 2450ms]
+Move 17: Red    (AI   ) → column 2, row 4  [nodes: 48,886  time: 1988ms]
+Move 18: Yellow (AI   ) → column 3, row 6  [nodes: 50,895  time: 1979ms]
+Move 19: Red    (AI   ) → column 6, row 3  [nodes: 12,749  time: 506ms]
+Move 20: Yellow (AI   ) → column 2, row 5  [nodes: 11,513  time: 429ms]
+Move 21: Red    (AI   ) → column 6, row 4  [nodes: 7,204  time: 278ms]
+Move 22: Yellow (AI   ) → column 4, row 6  [nodes: 3,966  time: 152ms]
+Move 23: Red    (AI   ) → column 5, row 1  [nodes: 1,042  time: 53ms]
+Move 24: Yellow (AI   ) → column 2, row 6  [nodes: 375  time: 24ms]
+Move 25: Red    (AI   ) → column 5, row 2  [nodes: 226  time: 19ms]
+Move 26: Yellow (AI   ) → column 5, row 3  [nodes: 34  time: 2ms]
+Move 27: Red    (AI   ) → column 5, row 4  [nodes: 27  time: 4ms]
+------------------------------------------------------------
+Result: Red wins!  (27 moves, 48.7s)
+AI stats: 931,648 total nodes  |  avg 34,505 nodes/move  |  avg 1362ms/move
+
+============================================================
+Game 45  [2026-06-04 21:14:08]
+Mode: AI vs AI  |  Depth: 7  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 12,813  time: 425ms]
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 34,655  time: 1246ms]
+Move  3: Red    (AI   ) → column 4, row 3  [nodes: 57,756  time: 1963ms]
+Move  4: Yellow (AI   ) → column 3, row 1  [nodes: 85,954  time: 2948ms]
+Move  5: Red    (AI   ) → column 4, row 4  [nodes: 45,501  time: 1561ms]
+Move  6: Yellow (AI   ) → column 4, row 5  [nodes: 37,649  time: 1324ms]
+Move  7: Red    (AI   ) → column 3, row 2  [nodes: 39,323  time: 1357ms]
+Move  8: Yellow (AI   ) → column 6, row 1  [nodes: 78,760  time: 2762ms]
+Move  9: Red    (AI   ) → column 3, row 3  [nodes: 23,630  time: 829ms]
+Move 10: Yellow (AI   ) → column 1, row 1  [nodes: 95,183  time: 3397ms]
+Move 11: Red    (AI   ) → column 3, row 4  [nodes: 19,346  time: 700ms]
+Move 12: Yellow (AI   ) → column 3, row 5  [nodes: 18,325  time: 672ms]
+Move 13: Red    (AI   ) → column 2, row 1  [nodes: 38,675  time: 1389ms]
+Move 14: Yellow (AI   ) → column 6, row 2  [nodes: 53,574  time: 1952ms]
+Move 15: Red    (AI   ) → column 2, row 2  [nodes: 49,210  time: 1788ms]
+Move 16: Yellow (AI   ) → column 2, row 3  [nodes: 54,682  time: 2046ms]
+Move 17: Red    (AI   ) → column 2, row 4  [nodes: 45,100  time: 1692ms]
+Move 18: Yellow (AI   ) → column 3, row 6  [nodes: 43,875  time: 1680ms]
+Move 19: Red    (AI   ) → column 6, row 3  [nodes: 9,799  time: 389ms]
+Move 20: Yellow (AI   ) → column 2, row 5  [nodes: 8,063  time: 339ms]
+Move 21: Red    (AI   ) → column 6, row 4  [nodes: 4,797  time: 210ms]
+Move 22: Yellow (AI   ) → column 4, row 6  [nodes: 1,837  time: 99ms]
+Move 23: Red    (AI   ) → column 5, row 1  [nodes: 109  time: 16ms]
+Move 24: Yellow (AI   ) → column 2, row 6  [nodes: 34  time: 9ms]
+Move 25: Red    (AI   ) → column 5, row 2  [nodes: 11  time: 0ms]
+Move 26: Yellow (AI   ) → column 5, row 3  [nodes: 4  time: 1ms]
+Move 27: Red    (AI   ) → column 5, row 4  [nodes: 0  time: 0ms]
+------------------------------------------------------------
+Result: Red wins!  (27 moves, 42.7s)
+AI stats: 858,665 total nodes  |  avg 31,802 nodes/move  |  avg 1140ms/move
+
+============================================================
+Game 46  [2026-06-04 21:14:55]
+Mode: AI vs AI  |  Depth: 3  |  First: Red  |  Alpha-beta: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 199  time: 12ms]
+Move  2: Yellow (AI   ) → column 2, row 1  [nodes: 459  time: 22ms]
+Move  3: Red    (AI   ) → column 5, row 1  [nodes: 410  time: 38ms]
+Move  4: Yellow (AI   ) → column 6, row 1  [nodes: 506  time: 38ms]
+Move  5: Red    (AI   ) → column 4, row 2  [nodes: 238  time: 28ms]
+Move  6: Yellow (AI   ) → column 5, row 2  [nodes: 391  time: 38ms]
+Move  7: Red    (AI   ) → column 4, row 3  [nodes: 132  time: 17ms]
+Move  8: Yellow (AI   ) → column 4, row 4  [nodes: 140  time: 21ms]
+Move  9: Red    (AI   ) → column 5, row 3  [nodes: 499  time: 34ms]
+Move 10: Yellow (AI   ) → column 5, row 4  [nodes: 664  time: 40ms]
+Move 11: Red    (AI   ) → column 2, row 2  [nodes: 597  time: 44ms]
+Move 12: Yellow (AI   ) → column 4, row 5  [nodes: 452  time: 42ms]
+Move 13: Red    (AI   ) → column 3, row 1  [nodes: 425  time: 41ms]
+Move 14: Yellow (AI   ) → column 2, row 3  [nodes: 524  time: 46ms]
+Move 15: Red    (AI   ) → column 2, row 4  [nodes: 583  time: 48ms]
+Move 16: Yellow (AI   ) → column 5, row 5  [nodes: 485  time: 45ms]
+Move 17: Red    (AI   ) → column 4, row 6  [nodes: 421  time: 36ms]
+Move 18: Yellow (AI   ) → column 5, row 6  [nodes: 144  time: 19ms]
+Move 19: Red    (AI   ) → column 2, row 5  [nodes: 183  time: 23ms]
+Move 20: Yellow (AI   ) → column 2, row 6  [nodes: 112  time: 16ms]
+Move 21: Red    (AI   ) → column 6, row 2  [nodes: 87  time: 13ms]
+Move 22: Yellow (AI   ) → column 7, row 1  [nodes: 66  time: 3ms]
+Move 23: Red    (AI   ) → column 7, row 2  [nodes: 98  time: 14ms]
+Move 24: Yellow (AI   ) → column 7, row 3  [nodes: 66  time: 12ms]
+Move 25: Red    (AI   ) → column 3, row 2  [nodes: 83  time: 12ms]
+Move 26: Yellow (AI   ) → column 3, row 3  [nodes: 22  time: 8ms]
+Move 27: Red    (AI   ) → column 3, row 4  [nodes: 42  time: 9ms]
+Move 28: Yellow (AI   ) → column 3, row 5  [nodes: 85  time: 15ms]
+Move 29: Red    (AI   ) → column 3, row 6  [nodes: 51  time: 10ms]
+Move 30: Yellow (AI   ) → column 7, row 4  [nodes: 24  time: 8ms]
+Move 31: Red    (AI   ) → column 7, row 5  [nodes: 24  time: 2ms]
+Move 32: Yellow (AI   ) → column 7, row 6  [nodes: 10  time: 1ms]
+Move 33: Red    (AI   ) → column 1, row 1  [nodes: 8  time: 2ms]
+Move 34: Yellow (AI   ) → column 1, row 2  [nodes: 8  time: 1ms]
+Move 35: Red    (AI   ) → column 1, row 3  [nodes: 8  time: 1ms]
+Move 36: Yellow (AI   ) → column 1, row 4  [nodes: 7  time: 0ms]
+Move 37: Red    (AI   ) → column 1, row 5  [nodes: 5  time: 0ms]
+Move 38: Yellow (AI   ) → column 1, row 6  [nodes: 3  time: 1ms]
+Move 39: Red    (AI   ) → column 6, row 3  [nodes: 1  time: 0ms]
+Move 40: Yellow (AI   ) → column 6, row 4  [nodes: 0  time: 0ms]
+------------------------------------------------------------
+Result: Yellow wins!  (40 moves, 18.6s)
+AI stats: 8,262 total nodes  |  avg 206 nodes/move  |  avg 19ms/move
+
+============================================================
+Game 47  [2026-06-04 21:57:38]
+Mode: AI vs AI  |  Depth: 3  |  First: Red  |  Alpha-beta: OFF  |  Move-order: OFF
+============================================================
+Move  1: Red    (AI   ) → column 3, row 1  [nodes: 2,800  time: 112ms]
+Move  2: Yellow (AI   ) → column 1, row 1  [nodes: 2,800  time: 131ms]
+Move  3: Red    (AI   ) → column 4, row 1  [nodes: 2,800  time: 133ms]
+Move  4: Yellow (AI   ) → column 5, row 1  [nodes: 2,420  time: 121ms]
+Move  5: Red    (AI   ) → column 4, row 2  [nodes: 2,800  time: 124ms]
+Move  6: Yellow (AI   ) → column 3, row 2  [nodes: 2,656  time: 129ms]
+Move  7: Red    (AI   ) → column 4, row 3  [nodes: 2,608  time: 127ms]
+Move  8: Yellow (AI   ) → column 4, row 4  [nodes: 999  time: 68ms]
+Move  9: Red    (AI   ) → column 3, row 3  [nodes: 2,678  time: 123ms]
+Move 10: Yellow (AI   ) → column 3, row 4  [nodes: 2,773  time: 134ms]
+Move 11: Red    (AI   ) → column 3, row 5  [nodes: 2,748  time: 127ms]
+Move 12: Yellow (AI   ) → column 4, row 5  [nodes: 2,513  time: 122ms]
+Move 13: Red    (AI   ) → column 1, row 2  [nodes: 2,278  time: 115ms]
+Move 14: Yellow (AI   ) → column 1, row 3  [nodes: 2,278  time: 116ms]
+Move 15: Red    (AI   ) → column 1, row 4  [nodes: 2,283  time: 119ms]
+Move 16: Yellow (AI   ) → column 1, row 5  [nodes: 2,258  time: 116ms]
+Move 17: Red    (AI   ) → column 3, row 6  [nodes: 2,035  time: 112ms]
+Move 18: Yellow (AI   ) → column 4, row 6  [nodes: 1,184  time: 78ms]
+Move 19: Red    (AI   ) → column 7, row 1  [nodes: 653  time: 44ms]
+Move 20: Yellow (AI   ) → column 7, row 2  [nodes: 653  time: 51ms]
+Move 21: Red    (AI   ) → column 5, row 2  [nodes: 653  time: 50ms]
+Move 22: Yellow (AI   ) → column 5, row 3  [nodes: 647  time: 58ms]
+Move 23: Red    (AI   ) → column 5, row 4  [nodes: 650  time: 55ms]
+Move 24: Yellow (AI   ) → column 1, row 6  [nodes: 635  time: 55ms]
+Move 25: Red    (AI   ) → column 7, row 3  [nodes: 326  time: 34ms]
+Move 26: Yellow (AI   ) → column 7, row 4  [nodes: 323  time: 31ms]
+Move 27: Red    (AI   ) → column 7, row 5  [nodes: 312  time: 35ms]
+Move 28: Yellow (AI   ) → column 7, row 6  [nodes: 248  time: 30ms]
+Move 29: Red    (AI   ) → column 2, row 1  [nodes: 110  time: 15ms]
+Move 30: Yellow (AI   ) → column 2, row 2  [nodes: 110  time: 16ms]
+Move 31: Red    (AI   ) → column 2, row 3  [nodes: 102  time: 14ms]
+Move 32: Yellow (AI   ) → column 2, row 4  [nodes: 109  time: 15ms]
+Move 33: Red    (AI   ) → column 2, row 5  [nodes: 100  time: 14ms]
+Move 34: Yellow (AI   ) → column 2, row 6  [nodes: 69  time: 13ms]
+Move 35: Red    (AI   ) → column 6, row 1  [nodes: 24  time: 7ms]
+Move 36: Yellow (AI   ) → column 6, row 2  [nodes: 24  time: 3ms]
+Move 37: Red    (AI   ) → column 5, row 5  [nodes: 24  time: 4ms]
+Move 38: Yellow (AI   ) → column 5, row 6  [nodes: 14  time: 1ms]
+Move 39: Red    (AI   ) → column 6, row 3  [nodes: 3  time: 0ms]
+Move 40: Yellow (AI   ) → column 6, row 4  [nodes: 2  time: 0ms]
+Move 41: Red    (AI   ) → column 6, row 5  [nodes: 1  time: 0ms]
+Move 42: Yellow (AI   ) → column 6, row 6  [nodes: 0  time: 0ms]
+------------------------------------------------------------
+Result: Yellow wins!  (42 moves, 21.4s)
+AI stats: 48,703 total nodes  |  avg 1,159 nodes/move  |  avg 63ms/move
+
+============================================================
+Game 48  [2026-06-04 22:00:11]
+Mode: AI vs AI  |  Depth: 4  |  First: Red  |  Alpha-beta: OFF  |  Move-order: OFF
+============================================================
+Move  1: Red    (AI   ) → column 3, row 1  [nodes: 19,607  time: 683ms]
+Move  2: Yellow (AI   ) → column 3, row 2  [nodes: 19,607  time: 716ms]
+Move  3: Red    (AI   ) → column 4, row 1  [nodes: 17,466  time: 635ms]
+Move  4: Yellow (AI   ) → column 2, row 1  [nodes: 13,841  time: 528ms]
+Move  5: Red    (AI   ) → column 3, row 3  [nodes: 16,210  time: 604ms]
+Move  6: Yellow (AI   ) → column 5, row 1  [nodes: 17,899  time: 670ms]
+Move  7: Red    (AI   ) → column 2, row 2  [nodes: 19,243  time: 712ms]
+Move  8: Yellow (AI   ) → column 5, row 2  [nodes: 19,338  time: 733ms]
+Move  9: Red    (AI   ) → column 5, row 3  [nodes: 17,470  time: 668ms]
+Move 10: Yellow (AI   ) → column 3, row 4  [nodes: 17,067  time: 663ms]
+Move 11: Red    (AI   ) → column 5, row 4  [nodes: 16,289  time: 621ms]
+Move 12: Yellow (AI   ) → column 2, row 3  [nodes: 15,722  time: 606ms]
+Move 13: Red    (AI   ) → column 5, row 5  [nodes: 15,597  time: 606ms]
+Move 14: Yellow (AI   ) → column 5, row 6  [nodes: 6,226  time: 265ms]
+Move 15: Red    (AI   ) → column 6, row 1  [nodes: 8,010  time: 331ms]
+Move 16: Yellow (AI   ) → column 2, row 4  [nodes: 6,658  time: 282ms]
+Move 17: Red    (AI   ) → column 6, row 2  [nodes: 6,544  time: 281ms]
+Move 18: Yellow (AI   ) → column 2, row 5  [nodes: 6,125  time: 260ms]
+Move 19: Red    (AI   ) → column 2, row 6  [nodes: 857  time: 65ms]
+Move 20: Yellow (AI   ) → column 6, row 3  [nodes: 2,076  time: 110ms]
+Move 21: Red    (AI   ) → column 3, row 5  [nodes: 1,858  time: 107ms]
+Move 22: Yellow (AI   ) → column 3, row 6  [nodes: 1,537  time: 94ms]
+Move 23: Red    (AI   ) → column 6, row 4  [nodes: 525  time: 44ms]
+Move 24: Yellow (AI   ) → column 4, row 2  [nodes: 166  time: 20ms]
+Move 25: Red    (AI   ) → column 4, row 3  [nodes: 162  time: 21ms]
+Move 26: Yellow (AI   ) → column 4, row 4  [nodes: 169  time: 23ms]
+Move 27: Red    (AI   ) → column 4, row 5  [nodes: 184  time: 25ms]
+Move 28: Yellow (AI   ) → column 6, row 5  [nodes: 305  time: 32ms]
+Move 29: Red    (AI   ) → column 4, row 6  [nodes: 448  time: 39ms]
+Move 30: Yellow (AI   ) → column 1, row 1  [nodes: 150  time: 21ms]
+Move 31: Red    (AI   ) → column 1, row 2  [nodes: 113  time: 18ms]
+Move 32: Yellow (AI   ) → column 1, row 3  [nodes: 72  time: 11ms]
+Move 33: Red    (AI   ) → column 1, row 4  [nodes: 66  time: 11ms]
+Move 34: Yellow (AI   ) → column 7, row 1  [nodes: 119  time: 17ms]
+Move 35: Red    (AI   ) → column 1, row 5  [nodes: 92  time: 10ms]
+Move 36: Yellow (AI   ) → column 1, row 6  [nodes: 37  time: 8ms]
+Move 37: Red    (AI   ) → column 6, row 6  [nodes: 14  time: 1ms]
+Move 38: Yellow (AI   ) → column 7, row 2  [nodes: 1  time: 0ms]
+Move 39: Red    (AI   ) → column 7, row 3  [nodes: 0  time: 0ms]
+------------------------------------------------------------
+Result: Red wins!  (39 moves, 27.9s)
+AI stats: 267,870 total nodes  |  avg 6,868 nodes/move  |  avg 270ms/move
+
+============================================================
+Game 49  [2026-06-04 22:01:56]
+Mode: AI vs AI  |  Depth: 5  |  First: Red  |  Alpha-beta: OFF  |  Move-order: OFF
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 137,256  time: 4698ms]
+Move  2: Yellow (AI   ) → column 2, row 1  [nodes: 125,591  time: 4392ms]
+Move  3: Red    (AI   ) → column 2, row 2  [nodes: 127,650  time: 4476ms]
+Move  4: Yellow (AI   ) → column 6, row 1  [nodes: 130,619  time: 4661ms]
+Move  5: Red    (AI   ) → column 4, row 2  [nodes: 133,760  time: 4744ms]
+Move  6: Yellow (AI   ) → column 4, row 3  [nodes: 112,200  time: 4083ms]
+Move  7: Red    (AI   ) → column 4, row 4  [nodes: 130,039  time: 4749ms]
+Move  8: Yellow (AI   ) → column 6, row 2  [nodes: 120,146  time: 4454ms]
+Move  9: Red    (AI   ) → column 6, row 3  [nodes: 116,814  time: 4354ms]
+Move 10: Yellow (AI   ) → column 2, row 3  [nodes: 119,782  time: 4492ms]
+Move 11: Red    (AI   ) → column 4, row 5  [nodes: 123,836  time: 4648ms]
+Move 12: Yellow (AI   ) → column 2, row 4  [nodes: 97,818  time: 3702ms]
+Move 13: Red    (AI   ) → column 2, row 5  [nodes: 83,069  time: 3135ms]
+Move 14: Yellow (AI   ) → column 6, row 4  [nodes: 76,457  time: 2925ms]
+Move 15: Red    (AI   ) → column 1, row 1  [nodes: 76,946  time: 2920ms]
+Move 16: Yellow (AI   ) → column 1, row 2  [nodes: 60,985  time: 2339ms]
+Move 17: Red    (AI   ) → column 1, row 3  [nodes: 70,343  time: 2716ms]
+Move 18: Yellow (AI   ) → column 4, row 6  [nodes: 67,165  time: 2602ms]
+Move 19: Red    (AI   ) → column 6, row 5  [nodes: 33,008  time: 1296ms]
+Move 20: Yellow (AI   ) → column 2, row 6  [nodes: 23,414  time: 933ms]
+Move 21: Red    (AI   ) → column 6, row 6  [nodes: 10,170  time: 422ms]
+Move 22: Yellow (AI   ) → column 3, row 1  [nodes: 3,676  time: 171ms]
+Move 23: Red    (AI   ) → column 7, row 1  [nodes: 2,227  time: 115ms]
+Move 24: Yellow (AI   ) → column 1, row 4  [nodes: 1,760  time: 100ms]
+Move 25: Red    (AI   ) → column 1, row 5  [nodes: 1,822  time: 100ms]
+Move 26: Yellow (AI   ) → column 1, row 6  [nodes: 726  time: 58ms]
+Move 27: Red    (AI   ) → column 7, row 2  [nodes: 239  time: 29ms]
+Move 28: Yellow (AI   ) → column 7, row 3  [nodes: 151  time: 21ms]
+Move 29: Red    (AI   ) → column 7, row 4  [nodes: 168  time: 23ms]
+Move 30: Yellow (AI   ) → column 7, row 5  [nodes: 69  time: 13ms]
+Move 31: Red    (AI   ) → column 7, row 6  [nodes: 72  time: 12ms]
+Move 32: Yellow (AI   ) → column 3, row 2  [nodes: 9  time: 1ms]
+Move 33: Red    (AI   ) → column 3, row 3  [nodes: 0  time: 0ms]
+------------------------------------------------------------
+Result: Red wins!  (33 moves, 87.9s)
+AI stats: 1,987,987 total nodes  |  avg 60,242 nodes/move  |  avg 2223ms/move
+
+============================================================
+Game 50  [2026-06-04 22:04:30]
+Mode: AI vs AI  |  Depth: 3  |  First: Red  |  Alpha-beta: ON  |  Move-order: OFF
+============================================================
+Move  1: Red    (AI   ) → column 3, row 1  [nodes: 481  time: 27ms]
+Move  2: Yellow (AI   ) → column 1, row 1  [nodes: 639  time: 49ms]
+Move  3: Red    (AI   ) → column 4, row 1  [nodes: 414  time: 35ms]
+Move  4: Yellow (AI   ) → column 5, row 1  [nodes: 1,008  time: 67ms]
+Move  5: Red    (AI   ) → column 4, row 2  [nodes: 637  time: 44ms]
+Move  6: Yellow (AI   ) → column 3, row 2  [nodes: 616  time: 38ms]
+Move  7: Red    (AI   ) → column 4, row 3  [nodes: 649  time: 49ms]
+Move  8: Yellow (AI   ) → column 4, row 4  [nodes: 506  time: 39ms]
+Move  9: Red    (AI   ) → column 3, row 3  [nodes: 364  time: 34ms]
+Move 10: Yellow (AI   ) → column 3, row 4  [nodes: 493  time: 42ms]
+Move 11: Red    (AI   ) → column 3, row 5  [nodes: 468  time: 39ms]
+Move 12: Yellow (AI   ) → column 4, row 5  [nodes: 422  time: 33ms]
+Move 13: Red    (AI   ) → column 1, row 2  [nodes: 208  time: 25ms]
+Move 14: Yellow (AI   ) → column 1, row 3  [nodes: 190  time: 22ms]
+Move 15: Red    (AI   ) → column 1, row 4  [nodes: 219  time: 26ms]
+Move 16: Yellow (AI   ) → column 1, row 5  [nodes: 230  time: 22ms]
+Move 17: Red    (AI   ) → column 3, row 6  [nodes: 523  time: 44ms]
+Move 18: Yellow (AI   ) → column 4, row 6  [nodes: 305  time: 27ms]
+Move 19: Red    (AI   ) → column 7, row 1  [nodes: 339  time: 37ms]
+Move 20: Yellow (AI   ) → column 7, row 2  [nodes: 338  time: 32ms]
+Move 21: Red    (AI   ) → column 5, row 2  [nodes: 325  time: 25ms]
+Move 22: Yellow (AI   ) → column 5, row 3  [nodes: 251  time: 26ms]
+Move 23: Red    (AI   ) → column 5, row 4  [nodes: 293  time: 26ms]
+Move 24: Yellow (AI   ) → column 1, row 6  [nodes: 166  time: 10ms]
+Move 25: Red    (AI   ) → column 7, row 3  [nodes: 166  time: 20ms]
+Move 26: Yellow (AI   ) → column 7, row 4  [nodes: 232  time: 23ms]
+Move 27: Red    (AI   ) → column 7, row 5  [nodes: 154  time: 18ms]
+Move 28: Yellow (AI   ) → column 7, row 6  [nodes: 146  time: 20ms]
+Move 29: Red    (AI   ) → column 2, row 1  [nodes: 52  time: 9ms]
+Move 30: Yellow (AI   ) → column 2, row 2  [nodes: 52  time: 8ms]
+Move 31: Red    (AI   ) → column 2, row 3  [nodes: 39  time: 11ms]
+Move 32: Yellow (AI   ) → column 2, row 4  [nodes: 45  time: 4ms]
+Move 33: Red    (AI   ) → column 2, row 5  [nodes: 50  time: 10ms]
+Move 34: Yellow (AI   ) → column 2, row 6  [nodes: 31  time: 8ms]
+Move 35: Red    (AI   ) → column 6, row 1  [nodes: 19  time: 3ms]
+Move 36: Yellow (AI   ) → column 6, row 2  [nodes: 22  time: 7ms]
+Move 37: Red    (AI   ) → column 5, row 5  [nodes: 22  time: 7ms]
+Move 38: Yellow (AI   ) → column 5, row 6  [nodes: 8  time: 1ms]
+Move 39: Red    (AI   ) → column 6, row 3  [nodes: 3  time: 0ms]
+Move 40: Yellow (AI   ) → column 6, row 4  [nodes: 2  time: 0ms]
+Move 41: Red    (AI   ) → column 6, row 5  [nodes: 1  time: 0ms]
+Move 42: Yellow (AI   ) → column 6, row 6  [nodes: 0  time: 0ms]
+------------------------------------------------------------
+Result: Yellow wins!  (42 moves, 19.7s)
+AI stats: 11,128 total nodes  |  avg 264 nodes/move  |  avg 23ms/move
+
+============================================================
+Game 51  [2026-06-04 22:04:56]
+Mode: AI vs AI  |  Depth: 4  |  First: Red  |  Alpha-beta: ON  |  Move-order: OFF
+============================================================
+Move  1: Red    (AI   ) → column 3, row 1  [nodes: 2,326  time: 96ms]
+Move  2: Yellow (AI   ) → column 3, row 2  [nodes: 2,415  time: 115ms]
+Move  3: Red    (AI   ) → column 4, row 1  [nodes: 3,472  time: 154ms]
+Move  4: Yellow (AI   ) → column 2, row 1  [nodes: 1,975  time: 98ms]
+Move  5: Red    (AI   ) → column 3, row 3  [nodes: 6,364  time: 259ms]
+Move  6: Yellow (AI   ) → column 5, row 1  [nodes: 2,989  time: 141ms]
+Move  7: Red    (AI   ) → column 2, row 2  [nodes: 2,193  time: 109ms]
+Move  8: Yellow (AI   ) → column 5, row 2  [nodes: 2,927  time: 137ms]
+Move  9: Red    (AI   ) → column 5, row 3  [nodes: 3,215  time: 152ms]
+Move 10: Yellow (AI   ) → column 3, row 4  [nodes: 4,221  time: 166ms]
+Move 11: Red    (AI   ) → column 5, row 4  [nodes: 3,843  time: 165ms]
+Move 12: Yellow (AI   ) → column 2, row 3  [nodes: 3,650  time: 164ms]
+Move 13: Red    (AI   ) → column 5, row 5  [nodes: 3,876  time: 175ms]
+Move 14: Yellow (AI   ) → column 5, row 6  [nodes: 3,306  time: 157ms]
+Move 15: Red    (AI   ) → column 6, row 1  [nodes: 2,421  time: 126ms]
+Move 16: Yellow (AI   ) → column 2, row 4  [nodes: 2,228  time: 112ms]
+Move 17: Red    (AI   ) → column 6, row 2  [nodes: 1,759  time: 100ms]
+Move 18: Yellow (AI   ) → column 2, row 5  [nodes: 1,140  time: 70ms]
+Move 19: Red    (AI   ) → column 2, row 6  [nodes: 591  time: 38ms]
+Move 20: Yellow (AI   ) → column 6, row 3  [nodes: 973  time: 70ms]
+Move 21: Red    (AI   ) → column 3, row 5  [nodes: 795  time: 54ms]
+Move 22: Yellow (AI   ) → column 3, row 6  [nodes: 496  time: 42ms]
+Move 23: Red    (AI   ) → column 6, row 4  [nodes: 230  time: 23ms]
+Move 24: Yellow (AI   ) → column 4, row 2  [nodes: 164  time: 23ms]
+Move 25: Red    (AI   ) → column 4, row 3  [nodes: 159  time: 12ms]
+Move 26: Yellow (AI   ) → column 4, row 4  [nodes: 163  time: 18ms]
+Move 27: Red    (AI   ) → column 4, row 5  [nodes: 137  time: 18ms]
+Move 28: Yellow (AI   ) → column 6, row 5  [nodes: 165  time: 18ms]
+Move 29: Red    (AI   ) → column 4, row 6  [nodes: 164  time: 19ms]
+Move 30: Yellow (AI   ) → column 1, row 1  [nodes: 74  time: 11ms]
+Move 31: Red    (AI   ) → column 1, row 2  [nodes: 51  time: 10ms]
+Move 32: Yellow (AI   ) → column 1, row 3  [nodes: 39  time: 8ms]
+Move 33: Red    (AI   ) → column 1, row 4  [nodes: 59  time: 13ms]
+Move 34: Yellow (AI   ) → column 7, row 1  [nodes: 101  time: 16ms]
+Move 35: Red    (AI   ) → column 1, row 5  [nodes: 49  time: 10ms]
+Move 36: Yellow (AI   ) → column 1, row 6  [nodes: 22  time: 7ms]
+Move 37: Red    (AI   ) → column 6, row 6  [nodes: 4  time: 1ms]
+Move 38: Yellow (AI   ) → column 7, row 2  [nodes: 1  time: 0ms]
+Move 39: Red    (AI   ) → column 7, row 3  [nodes: 0  time: 0ms]
+------------------------------------------------------------
+Result: Red wins!  (39 moves, 20.3s)
+AI stats: 58,757 total nodes  |  avg 1,506 nodes/move  |  avg 74ms/move
+
+============================================================
+Game 52  [2026-06-04 22:06:48]
+Mode: AI vs AI  |  Depth: 5  |  First: Red  |  Alpha-beta: ON  |  Move-order: OFF
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 9,058  time: 306ms]
+Move  2: Yellow (AI   ) → column 2, row 1  [nodes: 16,263  time: 579ms]
+Move  3: Red    (AI   ) → column 2, row 2  [nodes: 13,126  time: 465ms]
+Move  4: Yellow (AI   ) → column 6, row 1  [nodes: 15,791  time: 573ms]
+Move  5: Red    (AI   ) → column 4, row 2  [nodes: 6,878  time: 262ms]
+Move  6: Yellow (AI   ) → column 4, row 3  [nodes: 7,514  time: 291ms]
+Move  7: Red    (AI   ) → column 4, row 4  [nodes: 6,984  time: 271ms]
+Move  8: Yellow (AI   ) → column 6, row 2  [nodes: 4,934  time: 197ms]
+Move  9: Red    (AI   ) → column 6, row 3  [nodes: 6,526  time: 262ms]
+Move 10: Yellow (AI   ) → column 2, row 3  [nodes: 3,660  time: 152ms]
+Move 11: Red    (AI   ) → column 4, row 5  [nodes: 4,394  time: 176ms]
+Move 12: Yellow (AI   ) → column 2, row 4  [nodes: 4,145  time: 180ms]
+Move 13: Red    (AI   ) → column 2, row 5  [nodes: 3,578  time: 160ms]
+Move 14: Yellow (AI   ) → column 6, row 4  [nodes: 5,327  time: 211ms]
+Move 15: Red    (AI   ) → column 1, row 1  [nodes: 2,705  time: 121ms]
+Move 16: Yellow (AI   ) → column 1, row 2  [nodes: 1,720  time: 93ms]
+Move 17: Red    (AI   ) → column 1, row 3  [nodes: 2,532  time: 124ms]
+Move 18: Yellow (AI   ) → column 4, row 6  [nodes: 5,179  time: 221ms]
+Move 19: Red    (AI   ) → column 6, row 5  [nodes: 3,224  time: 145ms]
+Move 20: Yellow (AI   ) → column 2, row 6  [nodes: 2,871  time: 134ms]
+Move 21: Red    (AI   ) → column 6, row 6  [nodes: 1,549  time: 82ms]
+Move 22: Yellow (AI   ) → column 3, row 1  [nodes: 842  time: 55ms]
+Move 23: Red    (AI   ) → column 7, row 1  [nodes: 589  time: 50ms]
+Move 24: Yellow (AI   ) → column 1, row 4  [nodes: 790  time: 61ms]
+Move 25: Red    (AI   ) → column 1, row 5  [nodes: 416  time: 37ms]
+Move 26: Yellow (AI   ) → column 1, row 6  [nodes: 186  time: 25ms]
+Move 27: Red    (AI   ) → column 7, row 2  [nodes: 118  time: 15ms]
+Move 28: Yellow (AI   ) → column 7, row 3  [nodes: 87  time: 15ms]
+Move 29: Red    (AI   ) → column 7, row 4  [nodes: 99  time: 15ms]
+Move 30: Yellow (AI   ) → column 7, row 5  [nodes: 51  time: 10ms]
+Move 31: Red    (AI   ) → column 7, row 6  [nodes: 46  time: 10ms]
+Move 32: Yellow (AI   ) → column 3, row 2  [nodes: 9  time: 1ms]
+Move 33: Red    (AI   ) → column 3, row 3  [nodes: 0  time: 0ms]
+------------------------------------------------------------
+Result: Red wins!  (33 moves, 20.0s)
+AI stats: 131,191 total nodes  |  avg 3,975 nodes/move  |  avg 160ms/move
+
+============================================================
+Game 53  [2026-06-04 22:07:55]
+Mode: AI vs AI  |  Depth: 3  |  First: Red  |  Alpha-beta: ON  |  Move-order: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 199  time: 12ms]
+Move  2: Yellow (AI   ) → column 2, row 1  [nodes: 459  time: 41ms]
+Move  3: Red    (AI   ) → column 5, row 1  [nodes: 410  time: 37ms]
+Move  4: Yellow (AI   ) → column 6, row 1  [nodes: 506  time: 43ms]
+Move  5: Red    (AI   ) → column 4, row 2  [nodes: 238  time: 26ms]
+Move  6: Yellow (AI   ) → column 5, row 2  [nodes: 391  time: 38ms]
+Move  7: Red    (AI   ) → column 4, row 3  [nodes: 132  time: 12ms]
+Move  8: Yellow (AI   ) → column 4, row 4  [nodes: 140  time: 17ms]
+Move  9: Red    (AI   ) → column 5, row 3  [nodes: 499  time: 37ms]
+Move 10: Yellow (AI   ) → column 5, row 4  [nodes: 664  time: 53ms]
+Move 11: Red    (AI   ) → column 2, row 2  [nodes: 597  time: 50ms]
+Move 12: Yellow (AI   ) → column 4, row 5  [nodes: 452  time: 43ms]
+Move 13: Red    (AI   ) → column 3, row 1  [nodes: 425  time: 41ms]
+Move 14: Yellow (AI   ) → column 2, row 3  [nodes: 524  time: 40ms]
+Move 15: Red    (AI   ) → column 2, row 4  [nodes: 583  time: 47ms]
+Move 16: Yellow (AI   ) → column 5, row 5  [nodes: 485  time: 38ms]
+Move 17: Red    (AI   ) → column 4, row 6  [nodes: 421  time: 40ms]
+Move 18: Yellow (AI   ) → column 5, row 6  [nodes: 144  time: 14ms]
+Move 19: Red    (AI   ) → column 2, row 5  [nodes: 183  time: 19ms]
+Move 20: Yellow (AI   ) → column 2, row 6  [nodes: 112  time: 15ms]
+Move 21: Red    (AI   ) → column 6, row 2  [nodes: 87  time: 13ms]
+Move 22: Yellow (AI   ) → column 7, row 1  [nodes: 66  time: 12ms]
+Move 23: Red    (AI   ) → column 7, row 2  [nodes: 98  time: 16ms]
+Move 24: Yellow (AI   ) → column 7, row 3  [nodes: 66  time: 9ms]
+Move 25: Red    (AI   ) → column 3, row 2  [nodes: 83  time: 15ms]
+Move 26: Yellow (AI   ) → column 3, row 3  [nodes: 22  time: 3ms]
+Move 27: Red    (AI   ) → column 3, row 4  [nodes: 42  time: 10ms]
+Move 28: Yellow (AI   ) → column 3, row 5  [nodes: 85  time: 14ms]
+Move 29: Red    (AI   ) → column 3, row 6  [nodes: 51  time: 10ms]
+Move 30: Yellow (AI   ) → column 7, row 4  [nodes: 24  time: 4ms]
+Move 31: Red    (AI   ) → column 7, row 5  [nodes: 24  time: 4ms]
+Move 32: Yellow (AI   ) → column 7, row 6  [nodes: 10  time: 1ms]
+Move 33: Red    (AI   ) → column 1, row 1  [nodes: 8  time: 1ms]
+Move 34: Yellow (AI   ) → column 1, row 2  [nodes: 8  time: 2ms]
+Move 35: Red    (AI   ) → column 1, row 3  [nodes: 8  time: 2ms]
+Move 36: Yellow (AI   ) → column 1, row 4  [nodes: 7  time: 2ms]
+Move 37: Red    (AI   ) → column 1, row 5  [nodes: 5  time: 1ms]
+Move 38: Yellow (AI   ) → column 1, row 6  [nodes: 3  time: 0ms]
+Move 39: Red    (AI   ) → column 6, row 3  [nodes: 1  time: 0ms]
+Move 40: Yellow (AI   ) → column 6, row 4  [nodes: 0  time: 0ms]
+------------------------------------------------------------
+Result: Yellow wins!  (40 moves, 18.6s)
+AI stats: 8,262 total nodes  |  avg 206 nodes/move  |  avg 19ms/move
+
+============================================================
+Game 54  [2026-06-04 22:08:18]
+Mode: AI vs AI  |  Depth: 4  |  First: Red  |  Alpha-beta: ON  |  Move-order: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 1,284  time: 60ms]
+Move  2: Yellow (AI   ) → column 4, row 2  [nodes: 1,366  time: 76ms]
+Move  3: Red    (AI   ) → column 3, row 1  [nodes: 2,778  time: 100ms]
+Move  4: Yellow (AI   ) → column 5, row 1  [nodes: 2,040  time: 101ms]
+Move  5: Red    (AI   ) → column 4, row 3  [nodes: 2,812  time: 136ms]
+Move  6: Yellow (AI   ) → column 4, row 4  [nodes: 2,489  time: 122ms]
+Move  7: Red    (AI   ) → column 3, row 2  [nodes: 3,754  time: 173ms]
+Move  8: Yellow (AI   ) → column 3, row 3  [nodes: 1,988  time: 108ms]
+Move  9: Red    (AI   ) → column 2, row 1  [nodes: 3,956  time: 171ms]
+Move 10: Yellow (AI   ) → column 1, row 1  [nodes: 4,318  time: 191ms]
+Move 11: Red    (AI   ) → column 2, row 2  [nodes: 1,708  time: 98ms]
+Move 12: Yellow (AI   ) → column 3, row 4  [nodes: 1,362  time: 85ms]
+Move 13: Red    (AI   ) → column 4, row 5  [nodes: 1,102  time: 75ms]
+Move 14: Yellow (AI   ) → column 3, row 5  [nodes: 965  time: 59ms]
+Move 15: Red    (AI   ) → column 3, row 6  [nodes: 247  time: 28ms]
+Move 16: Yellow (AI   ) → column 1, row 2  [nodes: 727  time: 54ms]
+Move 17: Red    (AI   ) → column 4, row 6  [nodes: 345  time: 31ms]
+Move 18: Yellow (AI   ) → column 5, row 2  [nodes: 412  time: 36ms]
+Move 19: Red    (AI   ) → column 1, row 3  [nodes: 297  time: 25ms]
+Move 20: Yellow (AI   ) → column 1, row 4  [nodes: 390  time: 40ms]
+Move 21: Red    (AI   ) → column 1, row 5  [nodes: 425  time: 43ms]
+Move 22: Yellow (AI   ) → column 1, row 6  [nodes: 325  time: 30ms]
+Move 23: Red    (AI   ) → column 7, row 1  [nodes: 183  time: 22ms]
+Move 24: Yellow (AI   ) → column 7, row 2  [nodes: 185  time: 25ms]
+Move 25: Red    (AI   ) → column 7, row 3  [nodes: 153  time: 23ms]
+Move 26: Yellow (AI   ) → column 7, row 4  [nodes: 178  time: 21ms]
+Move 27: Red    (AI   ) → column 7, row 5  [nodes: 130  time: 21ms]
+Move 28: Yellow (AI   ) → column 7, row 6  [nodes: 136  time: 20ms]
+Move 29: Red    (AI   ) → column 5, row 3  [nodes: 43  time: 2ms]
+Move 30: Yellow (AI   ) → column 5, row 4  [nodes: 34  time: 8ms]
+Move 31: Red    (AI   ) → column 5, row 5  [nodes: 52  time: 10ms]
+Move 32: Yellow (AI   ) → column 5, row 6  [nodes: 14  time: 2ms]
+Move 33: Red    (AI   ) → column 2, row 3  [nodes: 8  time: 2ms]
+Move 34: Yellow (AI   ) → column 2, row 4  [nodes: 0  time: 0ms]
+------------------------------------------------------------
+Result: Yellow wins!  (34 moves, 17.0s)
+AI stats: 36,206 total nodes  |  avg 1,064 nodes/move  |  avg 58ms/move
+
+============================================================
+Game 55  [2026-06-04 22:08:41]
+Mode: AI vs AI  |  Depth: 5  |  First: Red  |  Alpha-beta: ON  |  Move-order: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 2,140  time: 71ms]
+Move  2: Yellow (AI   ) → column 3, row 1  [nodes: 6,215  time: 235ms]
+Move  3: Red    (AI   ) → column 4, row 2  [nodes: 2,078  time: 103ms]
+Move  4: Yellow (AI   ) → column 4, row 3  [nodes: 2,163  time: 109ms]
+Move  5: Red    (AI   ) → column 4, row 4  [nodes: 2,967  time: 126ms]
+Move  6: Yellow (AI   ) → column 6, row 1  [nodes: 8,800  time: 333ms]
+Move  7: Red    (AI   ) → column 3, row 2  [nodes: 5,109  time: 202ms]
+Move  8: Yellow (AI   ) → column 3, row 3  [nodes: 7,414  time: 291ms]
+Move  9: Red    (AI   ) → column 3, row 4  [nodes: 5,707  time: 226ms]
+Move 10: Yellow (AI   ) → column 6, row 2  [nodes: 10,928  time: 418ms]
+Move 11: Red    (AI   ) → column 6, row 3  [nodes: 13,341  time: 505ms]
+Move 12: Yellow (AI   ) → column 6, row 4  [nodes: 9,082  time: 356ms]
+Move 13: Red    (AI   ) → column 2, row 1  [nodes: 3,039  time: 141ms]
+Move 14: Yellow (AI   ) → column 2, row 2  [nodes: 8,912  time: 349ms]
+Move 15: Red    (AI   ) → column 2, row 3  [nodes: 5,584  time: 234ms]
+Move 16: Yellow (AI   ) → column 2, row 4  [nodes: 7,670  time: 310ms]
+Move 17: Red    (AI   ) → column 4, row 5  [nodes: 1,620  time: 91ms]
+Move 18: Yellow (AI   ) → column 4, row 6  [nodes: 2,888  time: 136ms]
+Move 19: Red    (AI   ) → column 3, row 5  [nodes: 3,002  time: 140ms]
+Move 20: Yellow (AI   ) → column 3, row 6  [nodes: 1,264  time: 72ms]
+Move 21: Red    (AI   ) → column 2, row 5  [nodes: 2,095  time: 111ms]
+Move 22: Yellow (AI   ) → column 5, row 1  [nodes: 1,775  time: 102ms]
+Move 23: Red    (AI   ) → column 1, row 1  [nodes: 816  time: 61ms]
+Move 24: Yellow (AI   ) → column 1, row 2  [nodes: 809  time: 61ms]
+Move 25: Red    (AI   ) → column 1, row 3  [nodes: 559  time: 50ms]
+Move 26: Yellow (AI   ) → column 5, row 2  [nodes: 559  time: 46ms]
+Move 27: Red    (AI   ) → column 1, row 4  [nodes: 42  time: 8ms]
+------------------------------------------------------------
+Result: Red wins!  (27 moves, 16.7s)
+AI stats: 116,578 total nodes  |  avg 4,317 nodes/move  |  avg 181ms/move
+
+============================================================
+Game 56  [2026-06-04 22:15:18]
+Mode: AI vs AI  |  Depth: 3  |  First: Red  |  Alpha-beta: ON  |  Move-order: ON
+============================================================
+Move  1: Red    (AI   ) → column 4, row 1  [nodes: 199  time: 12ms]
+Move  2: Yellow (AI   ) → column 2, row 1  [nodes: 459  time: 31ms]
+Move  3: Red    (AI   ) → column 5, row 1  [nodes: 410  time: 36ms]
+Move  4: Yellow (AI   ) → column 6, row 1  [nodes: 506  time: 45ms]
+Move  5: Red    (AI   ) → column 4, row 2  [nodes: 238  time: 25ms]
+Move  6: Yellow (AI   ) → column 5, row 2  [nodes: 391  time: 35ms]
+Move  7: Red    (AI   ) → column 4, row 3  [nodes: 132  time: 14ms]
+Move  8: Yellow (AI   ) → column 4, row 4  [nodes: 140  time: 16ms]
+Move  9: Red    (AI   ) → column 5, row 3  [nodes: 499  time: 36ms]
+Move 10: Yellow (AI   ) → column 5, row 4  [nodes: 664  time: 50ms]
+Move 11: Red    (AI   ) → column 2, row 2  [nodes: 597  time: 44ms]
+Move 12: Yellow (AI   ) → column 4, row 5  [nodes: 452  time: 41ms]
+Move 13: Red    (AI   ) → column 3, row 1  [nodes: 425  time: 38ms]
+Move 14: Yellow (AI   ) → column 2, row 3  [nodes: 524  time: 48ms]
+Move 15: Red    (AI   ) → column 2, row 4  [nodes: 583  time: 51ms]
+Move 16: Yellow (AI   ) → column 5, row 5  [nodes: 485  time: 37ms]
+Move 17: Red    (AI   ) → column 4, row 6  [nodes: 421  time: 35ms]
+Move 18: Yellow (AI   ) → column 5, row 6  [nodes: 144  time: 16ms]
+Move 19: Red    (AI   ) → column 2, row 5  [nodes: 183  time: 7ms]
+Move 20: Yellow (AI   ) → column 2, row 6  [nodes: 112  time: 16ms]
+Move 21: Red    (AI   ) → column 6, row 2  [nodes: 87  time: 14ms]
+Move 22: Yellow (AI   ) → column 7, row 1  [nodes: 66  time: 15ms]
+Move 23: Red    (AI   ) → column 7, row 2  [nodes: 98  time: 14ms]
+Move 24: Yellow (AI   ) → column 7, row 3  [nodes: 66  time: 13ms]
+Move 25: Red    (AI   ) → column 3, row 2  [nodes: 83  time: 14ms]
+Move 26: Yellow (AI   ) → column 3, row 3  [nodes: 22  time: 7ms]
+Move 27: Red    (AI   ) → column 3, row 4  [nodes: 42  time: 9ms]
+Move 28: Yellow (AI   ) → column 3, row 5  [nodes: 85  time: 13ms]
+Move 29: Red    (AI   ) → column 3, row 6  [nodes: 51  time: 9ms]
+Move 30: Yellow (AI   ) → column 7, row 4  [nodes: 24  time: 3ms]
+Move 31: Red    (AI   ) → column 7, row 5  [nodes: 24  time: 4ms]
+Move 32: Yellow (AI   ) → column 7, row 6  [nodes: 10  time: 2ms]
+Move 33: Red    (AI   ) → column 1, row 1  [nodes: 8  time: 1ms]
+Move 34: Yellow (AI   ) → column 1, row 2  [nodes: 8  time: 1ms]
+Move 35: Red    (AI   ) → column 1, row 3  [nodes: 8  time: 2ms]
+Move 36: Yellow (AI   ) → column 1, row 4  [nodes: 7  time: 2ms]
+Move 37: Red    (AI   ) → column 1, row 5  [nodes: 5  time: 1ms]
+Move 38: Yellow (AI   ) → column 1, row 6  [nodes: 3  time: 1ms]
+Move 39: Red    (AI   ) → column 6, row 3  [nodes: 1  time: 0ms]
+Move 40: Yellow (AI   ) → column 6, row 4  [nodes: 0  time: 0ms]
+------------------------------------------------------------
+Result: Yellow wins!  (40 moves, 18.5s)
+AI stats: 8,262 total nodes  |  avg 206 nodes/move  |  avg 18ms/move
+
+============================================================
+Game 57  [2026-06-04 22:16:36]
+Mode: Human vs AI  |  Depth: 3  |  First: Red  |  Alpha-beta: ON  |  Move-order: ON
+============================================================
+Move  1: Red    (Human) → column 4, row 1
+Move  2: Yellow (AI   ) → column 2, row 1  [nodes: 459  time: 28ms]
+Move  3: Red    (Human) → column 7, row 1
+Move  4: Yellow (AI   ) → column 5, row 1  [nodes: 489  time: 43ms]
+Move  5: Red    (Human) → column 6, row 1
+Move  6: Yellow (AI   ) → column 4, row 2  [nodes: 289  time: 27ms]
+Move  7: Red    (Human) → column 4, row 3
+Move  8: Yellow (AI   ) → column 5, row 2  [nodes: 535  time: 43ms]
+Move  9: Red    (Human) → column 6, row 2
+Move 10: Yellow (AI   ) → column 5, row 3  [nodes: 482  time: 41ms]
+Move 11: Red    (Human) → column 5, row 4
+Move 12: Yellow (AI   ) → column 3, row 1  [nodes: 543  time: 45ms]
+Move 13: Red    (Human) → column 7, row 2
+Move 14: Yellow (AI   ) → column 3, row 2  [nodes: 489  time: 46ms]
+Move 15: Red    (Human) → column 6, row 3
+Move 16: Yellow (AI   ) → column 2, row 2  [nodes: 66  time: 13ms]
+------------------------------------------------------------
+Result: Yellow wins!  (16 moves, 36.1s)
+AI stats: 3,352 total nodes  |  avg 419 nodes/move  |  avg 35ms/move
+
+============================================================
+Game 58  [2026-06-04 22:17:15]
+Mode: Human vs AI  |  Depth: 3  |  First: Red  |  Alpha-beta: ON  |  Move-order: ON
+============================================================
+Move  1: Red    (Human) → column 4, row 1
+Move  2: Yellow (AI   ) → column 2, row 1  [nodes: 459  time: 42ms]
+Move  3: Red    (Human) → column 7, row 1
+Move  4: Yellow (AI   ) → column 5, row 1  [nodes: 489  time: 41ms]
+Move  5: Red    (Human) → column 3, row 1
+Move  6: Yellow (AI   ) → column 4, row 2  [nodes: 301  time: 26ms]
+Move  7: Red    (Human) → column 3, row 2
+Move  8: Yellow (AI   ) → column 3, row 3  [nodes: 322  time: 33ms]
+Move  9: Red    (Human) → column 3, row 4
+Move 10: Yellow (AI   ) → column 5, row 2  [nodes: 312  time: 28ms]
+Move 11: Red    (Human) → column 4, row 3
+Move 12: Yellow (AI   ) → column 4, row 4  [nodes: 321  time: 23ms]
+Move 13: Red    (Human) → column 6, row 1
+Move 14: Yellow (AI   ) → column 2, row 2  [nodes: 1,036  time: 67ms]
+Move 15: Red    (Human) → column 1, row 1
+Move 16: Yellow (AI   ) → column 5, row 3  [nodes: 451  time: 43ms]
+Move 17: Red    (Human) → column 6, row 2
+Move 18: Yellow (AI   ) → column 5, row 4  [nodes: 102  time: 16ms]
+------------------------------------------------------------
+Result: Yellow wins!  (18 moves, 37.6s)
+AI stats: 3,793 total nodes  |  avg 421 nodes/move  |  avg 35ms/move
+
+============================================================
+Game 59  [2026-06-04 22:17:54]
+Mode: Human vs AI  |  Depth: 3  |  First: Red  |  Alpha-beta: ON  |  Move-order: ON
+============================================================
+Move  1: Red    (Human) → column 2, row 1
+Move  2: Yellow (AI   ) → column 4, row 1  [nodes: 232  time: 25ms]
+Move  3: Red    (Human) → column 3, row 1
+Move  4: Yellow (AI   ) → column 3, row 2  [nodes: 307  time: 31ms]
+Move  5: Red    (Human) → column 4, row 2
+Move  6: Yellow (AI   ) → column 3, row 3  [nodes: 311  time: 32ms]
+Move  7: Red    (Human) → column 3, row 4
+Move  8: Yellow (AI   ) → column 4, row 3  [nodes: 259  time: 26ms]
+Move  9: Red    (Human) → column 5, row 1
+Move 10: Yellow (AI   ) → column 4, row 4  [nodes: 260  time: 29ms]
+Move 11: Red    (Human) → column 5, row 2
+Move 12: Yellow (AI   ) → column 5, row 3  [nodes: 494  time: 37ms]
+Move 13: Red    (Human) → column 7, row 1
+Move 14: Yellow (AI   ) → column 2, row 2  [nodes: 423  time: 39ms]
+Move 15: Red    (Human) → column 1, row 1
+Move 16: Yellow (AI   ) → column 2, row 3  [nodes: 36  time: 8ms]
+------------------------------------------------------------
+Result: Yellow wins!  (16 moves, 28.2s)
+AI stats: 2,322 total nodes  |  avg 290 nodes/move  |  avg 28ms/move
+
+============================================================
+Game 60  [2026-06-04 22:18:24]
+Mode: Human vs AI  |  Depth: 3  |  First: Red  |  Alpha-beta: ON  |  Move-order: ON
+============================================================
+Move  1: Red    (Human) → column 7, row 1
+Move  2: Yellow (AI   ) → column 4, row 1  [nodes: 273  time: 24ms]
+Move  3: Red    (Human) → column 1, row 1
+Move  4: Yellow (AI   ) → column 3, row 1  [nodes: 442  time: 34ms]
+Move  5: Red    (Human) → column 3, row 2
+Move  6: Yellow (AI   ) → column 5, row 1  [nodes: 418  time: 38ms]
+Move  7: Red    (Human) → column 6, row 1
+Move  8: Yellow (AI   ) → column 2, row 1  [nodes: 246  time: 28ms]
+------------------------------------------------------------
+Result: Yellow wins!  (8 moves, 9.1s)
+AI stats: 1,379 total nodes  |  avg 344 nodes/move  |  avg 31ms/move
